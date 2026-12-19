@@ -1,0 +1,1246 @@
+OrderID,OrderDate,CustomerName,Email,Region,Category,PaymentMethod,Quantity,UnitPrice,Discount_%
+1327,2026-08-17,POOJA SHINDE,user326@mail.com,NORTH,Electronics,Cash,,999.0,5.0
+1963,2026-10-17,  Pooja Shinde,user962@mail.com,north,Sports,upi,5.0,4999.0,5.0
+1609,2026-09-15,Sneha Joshi,user608@mail.com,North,sports,NetBanking,2.0,499.0,5.0
+1459,2026-01-27,  Rohan Deshmukh,user458@mail.com,NORTH,BOOKS,Card,7.0,4999.0,0.0
+2151,2026-02-24,sneha joshi,user1150@mail.com,EAST,Electronics,Cash,6.0,1499.0,15.0
+1024,2026-06-18,Rohan Deshmukh,user23@mail.com,East,books,Cash,5.0,199.0,5.0
+1580,2026-05-10,ROHAN DESHMUKH,user579@mail.com, East ,Clothing,NetBanking,3.0,999.0,10.0
+1420,2026-06-24,SNEHA JOSHI,user419@mail.com,North,Books ,Cash,,199.0,15.0
+1424,2026-02-14,  Vikram More,user423@mail.com,South,Electronics,Cash,3.0,1499.0,0.0
+1016,2026-02-12,isha kulkarni,user15@mail.com,south,Home,Card,-3.0,199.0,20.0
+1140,09/01/2026,ISHA KULKARNI,user139@mail.com,South,Clothing,Cash,7.0,999.0,15.0
+1270,2026-11-14,VIKRAM MORE,user269@mail.com,North,home,upi,2.0,499.0,10.0
+1621,30/07/2026,  Sneha Joshi,user620@mail.com,north,Home,Cash,5.0,499.0,15.0
+1712,2026-01-24,  Isha Kulkarni,user711@mail.com,south,CLOTHING,Card,5.0,,5.0
+2062,2026-10-07,isha kulkarni,user1061@mail.com,West,Home ,NetBanking,7.0,2999.0,5.0
+1748,2026-07-13,,user747@mail.com,SOUTH,clothing,Cash,4.0,999.0,
+1619,2026-06-05,  Vikram More,user618@mail.com,South,Books,NetBanking,4.0,2999.0,5.0
+1879,2026-11-03,Sneha Joshi,user878@mail.com, South ,sports,upi,2.0,2999.0,5.0
+1590,2026-11-05,Isha Kulkarni,user589@mail.com,East,Clothing ,upi,1.0,,15.0
+1930,2026-02-24,  Rohan Deshmukh,user929@mail.com,WEST,Sports ,upi,7.0,999.0,15.0
+1867,2026-03-17,ROHAN DESHMUKH,user866@mail.com,NORTH,books,Card,4.0,199.0,20.0
+1254,27 Apr 2026,Isha Kulkarni,user253@mail.com,WEST,Sports,Cash,2.0,499.0,20.0
+1458,2026-03-26,  Aarav Patil,user457@mail.com,North,Electronics,Card,7.0,499.0,15.0
+1490,2026-07-21,rohan deshmukh,user489@mail.com,South,Electronics,Card,4.0,499.0,10.0
+1545,30/01/2026,  Aarav Patil,user544@mail.com,South,Clothing,NetBanking,2.0,199.0,0.0
+1428,2026-10-12,aarav patil,user427@mail.com,SOUTH,Books,Card,4.0,4999.0,5.0
+1496,2026-05-30,rohan deshmukh,user495@mail.com,South,books,upi,4.0,999.0,5.0
+1863,2026-03-28,isha kulkarni,user862@mail.com,East,Sports,NetBanking,2.0,499.0,20.0
+1058,2026-10-14,SNEHA JOSHI,user57@mail.com,South,SPORTS,U.P.I,1.0,4999.0,20.0
+1289,2026-07-21,Sneha Joshi,user288@mail.com, West ,Home,NetBanking,5.0,2999.0,10.0
+1041,2026-11-21,,user40@mail.com,east,Electronics,NetBanking,2.0,4999.0,20.0
+1905,2026-07-17,VIKRAM MORE,user904@mail.com,West,Home,Card,1.0,199.0,15.0
+1642,2026-01-23,rohan deshmukh,user641@mail.com,North,Sports,Cash,5.0,4999.0,10.0
+1004,2026-06-14,  Aarav Patil,user3@mail.com,north,Home,NetBanking,1.0,999.0,15.0
+1824,2026-11-02,SNEHA JOSHI,user823@mail.com,south,Clothing,Card,5.0,4999.0,15.0
+1848,2026-10-03,POOJA SHINDE,user847@mail.com,East,Home,NetBanking,1.0,199.0,0.0
+1895,2026-07-07,  Sneha Joshi,user894@mail.com,south,Sports,Cash,4.0,499.0,20.0
+1967,2026-07-09,  Pooja Shinde,user966@mail.com,West,Home,upi,7.0,199.0,0.0
+1046,not available,  Rohan Deshmukh,user45@mail.com,East,Clothing,Card,7.0,199.0,20.0
+1268,2026-07-05,Pooja Shinde,user267@mail.com,South,ELECTRONICS,Card,4.0,499.0,0.0
+1255,2026-01-31,aarav patil,user254@mail.com,EAST,ELECTRONICS,NetBanking,4.0,2999.0,20.0
+1515,2026-04-14,Sneha Joshi,user514@mail.com,NORTH,Books ,Cash,1.0,499.0,0.0
+2134,2026-07-02,pooja shinde,user1133@mail.com,East,Clothing,Card,5.0,4999.0,
+1925,2026-05-14,rohan deshmukh,user924@mail.com,East,Sports,NetBanking,5.0,4999.0,10.0
+1429,not available,Rohan Deshmukh,user428@mail.com,,Home,Card,2.0,199.0,15.0
+1363,2026-06-14,ROHAN DESHMUKH,user362@mail.com,North,Sports ,upi,5.0,1499.0,0.0
+1549,2026-04-16,Aarav Patil,user548@mail.com,South,Home,Cash,5.0,1499.0,15.0
+1339,2026-07-23,Sneha Joshi,user338@mail.com,West,Electronics,Card,,199.0,20.0
+1841,28 Aug 2026,isha kulkarni,user840@mail.com,North,Electronics,U.P.I,6.0,2999.0,20.0
+1118,2026-01-30,  Aarav Patil,user117@mail.com,north,Home ,Card,2.0,2999.0,0.0
+1107,2026-06-14,isha kulkarni,user106@mail.com,south,Home,Cash,2.0,2999.0,15.0
+1755,2026-08-26,  Pooja Shinde,user754@mail.com, East ,sports,upi,4.0,4999.0,15.0
+1236,26 Jan 2026,isha kulkarni,user235@mail.com,East,ELECTRONICS,U.P.I,2.0,2999.0,10.0
+1733,2026-07-10,  Sneha Joshi,user732@mail.com,South,Books,Card,7.0,2999.0,0.0
+1645,2026-04-21,POOJA SHINDE,user644@mail.com,East,Sports,NetBanking,4.0,999.0,5.0
+1710,2026-09-09,POOJA SHINDE,user709@mail.com,South,electronics,Card,4.0,1499.0,10.0
+1859,2026-06-10,Rohan Deshmukh,user858@mail.com,South,clothing,U.P.I,5.0,999.0,10.0
+1565,2026-08-22,  Vikram More,user564@mail.com,East,Clothing,upi,5.0,999.0,5.0
+1534,2026-11-16,  Pooja Shinde,user533@mail.com,east,Sports,upi,1.0,2999.0,15.0
+1773,2026-04-17,SNEHA JOSHI,user772@mail.com,east,Books,NetBanking,3.0,1499.0,5.0
+1603,2026-01-22,AARAV PATIL,user602@mail.com,east,Clothing,NetBanking,2.0,199.0,10.0
+1653,2026-03-08,SNEHA JOSHI,user652@mail.com,West,Clothing,upi,6.0,999.0,20.0
+1748,2026-07-13,,user747@mail.com,SOUTH,clothing,Cash,4.0,999.0,
+1611,2026-03-30,,user610@mail.com,NORTH,Electronics,NetBanking,7.0,4999.0,
+1012,2026-11-03,AARAV PATIL,user11@mail.com,EAST,Sports,Cash,3.0,199.0,20.0
+1405,04/09/2026,VIKRAM MORE,user404@mail.com,North,Electronics,upi,3.0,4999.0,0.0
+1629,2026-01-07,AARAV PATIL,user628@mail.com,North,ELECTRONICS,U.P.I,4.0,2999.0,15.0
+1353,2026-08-03,vikram more,user352@mail.com,west,SPORTS,upi,,499.0,10.0
+1584,not available,POOJA SHINDE,user583@mail.com,,Electronics,upi,7.0,499.0,5.0
+1150,2026-04-07,POOJA SHINDE,user149@mail.com,North,Clothing,upi,4.0,499.0,10.0
+1911,2026-02-08,POOJA SHINDE,user910@mail.com,EAST,Electronics,Cash,3.0,999.0,10.0
+1856,2026-06-23,  Isha Kulkarni,user855@mail.com,North,Sports,Cash,2.0,999.0,10.0
+1518,29 Jan 2026,Rohan Deshmukh,user517@mail.com,West,books,Cash,,499.0,0.0
+1367,2026-03-06,sneha joshi,user366@mail.com,SOUTH,Books,NetBanking,-3.0,199.0,
+1157,2026-11-09,Sneha Joshi,user156@mail.com,south,Books,upi,4.0,1499.0,5.0
+1522,2026-09-25,,user521@mail.com,west,Clothing ,NetBanking,,499.0,0.0
+1681,2026-04-18,Isha Kulkarni,user680@mail.com,SOUTH,Electronics,Card,,199.0,0.0
+1632,2026-09-17,ROHAN DESHMUKH,user631@mail.com,North,Home,upi,6.0,4999.0,20.0
+2030,2026-07-15,  Isha Kulkarni,user1029@mail.com,NORTH,Home,U.P.I,4.0,2999.0,20.0
+1799,17/03/2026,  Pooja Shinde,user798@mail.com,East,Books ,Card,1.0,499.0,15.0
+1819,2026-07-22,ISHA KULKARNI,user818@mail.com,west,Home,NetBanking,3.0,199.0,15.0
+2118,2026-03-20,  Pooja Shinde,user1117@mail.com,West,Home ,Cash,7.0,499.0,15.0
+1715,2026-02-10,  Aarav Patil,user714@mail.com,WEST,Sports,NetBanking,,1499.0,20.0
+1035,2026-06-01,  Rohan Deshmukh,user34@mail.com,East,Electronics ,Cash,3.0,499.0,0.0
+2180,2026-01-03,  Pooja Shinde,user1179@mail.com,west,books,upi,,4999.0,15.0
+1572,2026-07-16,AARAV PATIL,user571@mail.com,East,Home,Card,3.0,199.0,
+1438,2026-11-18,isha kulkarni,user437@mail.com,West,Books,Card,5.0,499.0,20.0
+1866,18 Apr 2026,Rohan Deshmukh,user865@mail.com,North,Books,NetBanking,2.0,999.0,0.0
+1203,2026-08-07,SNEHA JOSHI,user202@mail.com,East,SPORTS,NetBanking,2.0,1499.0,20.0
+1942,2026-11-04,  Sneha Joshi,user941@mail.com,EAST,ELECTRONICS,Cash,5.0,4999.0,0.0
+1812,2026-06-09,vikram more,user811@mail.com, North ,books,upi,1.0,1499.0,5.0
+1434,2026-01-23,SNEHA JOSHI,user433@mail.com,North,Clothing,Cash,3.0,4999.0,20.0
+1407,2026-01-03,isha kulkarni,user406@mail.com,EAST,Clothing,NetBanking,7.0,2999.0,20.0
+1269,2026-08-13,Sneha Joshi,user268@mail.com,West,Electronics,Card,1.0,1499.0,20.0
+1209,2026-02-25,  Rohan Deshmukh,user208@mail.com,West,Clothing,upi,1.0,2999.0,0.0
+2125,2026-10-09,Isha Kulkarni,user1124@mail.com,North,Electronics,upi,6.0,499.0,15.0
+2153,2026-10-08,aarav patil,user1152@mail.com,SOUTH,Books,Cash,5.0,999999.0,150.0
+1620,2026-02-23,vikram more,user619@mail.com,West,Sports,NetBanking,5.0,2999.0,20.0
+1723,2026-07-13,Aarav Patil,user722@mail.com,East,Books,upi,2.0,2999.0,
+2112,2026-10-06,vikram more,user1111@mail.com, West ,electronics,NetBanking,6.0,4999.0,15.0
+1939,2026-09-10,sneha joshi,user938@mail.com,SOUTH,Clothing ,NetBanking,2.0,1499.0,15.0
+1051,2026-11-03,Aarav Patil,user50@mail.com,,Clothing,upi,3.0,199.0,10.0
+2121,2026-02-06,  Aarav Patil,user1120@mail.com,East,Electronics,Cash,6.0,2999.0,5.0
+2124,23/11/2026,POOJA SHINDE,user1123@mail.com,South,Home,Card,6.0,1499.0,
+1535,2026-03-31,  Isha Kulkarni,user534@mail.com,East,Sports,U.P.I,6.0,499.0,15.0
+2081,2026-06-28,Rohan Deshmukh,user1080@mail.com, East ,Books,NetBanking,7.0,999.0,20.0
+1251,2026-06-13,ISHA KULKARNI,user250@mail.com,south,Clothing ,upi,,1499.0,0.0
+1947,22/03/2026,Isha Kulkarni,user946@mail.com, North ,Electronics,NetBanking,,2999.0,10.0
+1635,2026-11-20,aarav patil,user634@mail.com,SOUTH,clothing,upi,4.0,199.0,10.0
+2150,2026-03-29,  Vikram More,user1149@mail.com,South,sports,upi,5.0,499.0,10.0
+1432,2026-01-04,  Isha Kulkarni,user431@mail.com,South,Clothing,Card,,2999.0,15.0
+1445,2026-11-03,ROHAN DESHMUKH,user444@mail.com,North,home,upi,5.0,1499.0,10.0
+1433,not available,SNEHA JOSHI,user432@mail.com,East,HOME,NetBanking,4.0,499.0,0.0
+1576,2026-02-11,POOJA SHINDE,user575@mail.com, East ,Electronics ,NetBanking,6.0,4999.0,10.0
+1033,2026-03-23,SNEHA JOSHI,user32@mail.com,East,Home,NetBanking,1.0,2999.0,15.0
+1336,2026-11-20,Vikram More,user335@mail.com,West,clothing,Card,,2999.0,150.0
+1602,2026-01-14,sneha joshi,user601@mail.com,east,Electronics,Cash,3.0,199.0,0.0
+1160,2026-04-15,POOJA SHINDE,user159@mail.com,East,Clothing,Card,7.0,199.0,5.0
+1608,10 Jan 2026,aarav patil,user607@mail.com,SOUTH,Books,Card,6.0,199.0,0.0
+2158,2026-09-27,SNEHA JOSHI,user1157@mail.com,EAST,ELECTRONICS,Card,4.0,499.0,20.0
+2008,not available,VIKRAM MORE,user1007@mail.com,East,Books,Cash,4.0,4999.0,15.0
+2064,2026-08-23,  Vikram More,user1063@mail.com,West,Electronics,Card,3.0,4999.0,10.0
+2007,2026-04-08,isha kulkarni,user1006@mail.com,North,Books,upi,3.0,199.0,0.0
+1167,2026-06-15,rohan deshmukh,user166@mail.com,West,sports,upi,-3.0,999.0,0.0
+2191,2026-08-02,  Aarav Patil,user1190@mail.com,East,home,NetBanking,4.0,999999.0,0.0
+1910,2026-01-08,VIKRAM MORE,user909@mail.com,south,ELECTRONICS,upi,2.0,499.0,
+1052,2026-07-15,  Aarav Patil,user51@mail.com,south,Clothing,NetBanking,2.0,499.0,15.0
+1717,2026-05-02,ISHA KULKARNI,user716@mail.com,North,HOME,Cash,3.0,2999.0,5.0
+1631,2026-08-30,  Vikram More,user630@mail.com,East,Home,Cash,3.0,4999.0,10.0
+1472,2026-01-27,Aarav Patil,user471@mail.com,North,Electronics,upi,7.0,2999.0,0.0
+1738,2026-09-25,  Rohan Deshmukh,user737@mail.com,East,Home,upi,7.0,4999.0,0.0
+1702,2026-05-17,Pooja Shinde,user701@mail.com,North,Sports,U.P.I,7.0,499.0,20.0
+1086,2026-04-25,isha kulkarni,user85@mail.com,South,Electronics,Cash,3.0,199.0,15.0
+1200,2026-07-26,ROHAN DESHMUKH,user199@mail.com,,Sports,upi,7.0,499.0,5.0
+2066,2026-07-24,vikram more,user1065@mail.com,West,books,upi,6.0,499.0,10.0
+1858,2026-04-17,Aarav Patil,user857@mail.com,South,sports,Cash,2.0,4999.0,10.0
+1766,2026-03-31,  Pooja Shinde,user765@mail.com,north,Clothing,NetBanking,2.0,499.0,20.0
+1221,2026-11-15,ISHA KULKARNI,user220@mail.com,south,Sports,Cash,6.0,499.0,15.0
+1122,2026-01-09,Aarav Patil,user121@mail.com,West,Electronics,U.P.I,5.0,999.0,5.0
+2104,2026-02-22,  Aarav Patil,user1103@mail.com,East,home,Cash,3.0,199.0,15.0
+1029,2026-10-10,  Rohan Deshmukh,, East ,Home,upi,6.0,999.0,10.0
+1438,2026-11-18,isha kulkarni,user437@mail.com,West,Books,Card,5.0,499.0,20.0
+2184,2026-05-27,aarav patil,user1183@mail.com,NORTH,clothing,Card,6.0,999.0,20.0
+1345,2026-06-10,  Isha Kulkarni,user344@mail.com,North,Electronics,U.P.I,3.0,2999.0,20.0
+2042,2026-08-10,POOJA SHINDE,,South,BOOKS,NetBanking,1.0,2999.0,5.0
+1344,10/01/2026,  Pooja Shinde,user343@mail.com,West,Books,Cash,3.0,199.0,15.0
+1301,2026-01-02,pooja shinde,user300@mail.com, West ,BOOKS,Card,3.0,2999.0,15.0
+1997,2026-08-18,  Vikram More,user996@mail.com,South,BOOKS,upi,4.0,4999.0,10.0
+1729,01 Jan 2026,Sneha Joshi,user728@mail.com,East,sports,Cash,4.0,999.0,5.0
+1296,2026-03-30,  Vikram More,user295@mail.com,NORTH,Books,Cash,5.0,499.0,0.0
+1048,2026-06-09,ROHAN DESHMUKH,user47@mail.com,North,Electronics ,U.P.I,1.0,1499.0,15.0
+1166,2026-11-07,VIKRAM MORE,user165@mail.com,EAST,SPORTS,upi,3.0,999.0,15.0
+1990,2026-03-13,ISHA KULKARNI,user989@mail.com, East ,SPORTS,NetBanking,7.0,999.0,15.0
+2004,2026-06-07,Vikram More,user1003@mail.com, West ,Sports,upi,4.0,199.0,0.0
+1742,2026-11-18,VIKRAM MORE,user741@mail.com,East,Electronics,Card,1.0,4999.0,
+1684,2026-03-12,rohan deshmukh,user683@mail.com,South,home,Cash,3.0,1499.0,0.0
+1413,30 Sep 2026,POOJA SHINDE,user412@mail.com,East,Clothing,Cash,7.0,999.0,10.0
+1073,2026-10-10,ISHA KULKARNI,user72@mail.com,west,Home,NetBanking,7.0,4999.0,5.0
+1908,2026-03-17,pooja shinde,user907@mail.com,EAST,BOOKS,Card,7.0,2999.0,20.0
+1137,2026-10-14,Aarav Patil,user136@mail.com,South,Home,Cash,1.0,199.0,5.0
+1578,2026-01-11,  Vikram More,user577@mail.com,east,Clothing,Cash,5.0,1499.0,0.0
+2060,2026-07-26,  Aarav Patil,user1059@mail.com,North,Clothing,U.P.I,5.0,4999.0,0.0
+1626,2026-06-25,  Rohan Deshmukh,user625@mail.com,east,Home,upi,2.0,1499.0,20.0
+1274,2026-08-20,Isha Kulkarni,user273@mail.com,south,Books,upi,3.0,4999.0,15.0
+1393,2026-06-14,pooja shinde,user392@mail.com,West,Clothing,NetBanking,4.0,999.0,15.0
+1480,2026-01-24,  Sneha Joshi,user479@mail.com,,Clothing,NetBanking,1.0,2999.0,15.0
+1036,2026-06-19,POOJA SHINDE,,North,Clothing,NetBanking,7.0,2999.0,20.0
+1934,2026-04-30,  Aarav Patil,user933@mail.com,West,Books,U.P.I,3.0,4999.0,15.0
+1835,2026-07-17,  Vikram More,user834@mail.com,West,books,Card,7.0,199.0,20.0
+1293,2026-10-02,  Aarav Patil,user292@mail.com,South,Books,NetBanking,5.0,4999.0,0.0
+2072,2026-02-03,  Pooja Shinde,user1071@mail.com,West,Sports,upi,,499.0,10.0
+1476,2026-04-30,VIKRAM MORE,user475@mail.com,North,home,NetBanking,6.0,499.0,5.0
+1060,12/02/2026,sneha joshi,user59@mail.com,EAST,sports,Cash,5.0,,0.0
+1444,2026-06-26,  Aarav Patil,user443@mail.com,East,books,Cash,7.0,999.0,0.0
+1348,2026-09-21,SNEHA JOSHI,user347@mail.com,West,Home,Card,2.0,2999.0,20.0
+1975,2026-01-08,Vikram More,user974@mail.com,NORTH,home,Cash,3.0,499.0,15.0
+1657,2026-04-12,Aarav Patil,user656@mail.com,SOUTH,Electronics,upi,7.0,499.0,20.0
+1396,2026-10-18,Isha Kulkarni,user395@mail.com,South,Books ,upi,3.0,999.0,5.0
+1709,2026-02-18,  Sneha Joshi,,North,Clothing,NetBanking,5.0,1499.0,20.0
+2195,28 Sep 2026,  Sneha Joshi,user1194@mail.com,West,Books,NetBanking,2.0,199.0,0.0
+2110,25/04/2026,SNEHA JOSHI,user1109@mail.com,South,Clothing,NetBanking,6.0,,10.0
+1806,08/05/2026,  Aarav Patil,user805@mail.com,West,Home ,Card,-3.0,2999.0,0.0
+1389,12 Mar 2026,Sneha Joshi,user388@mail.com,South,ELECTRONICS,NetBanking,7.0,499.0,5.0
+1100,2026-11-25,isha kulkarni,user99@mail.com,west,Electronics,upi,7.0,199.0,
+1934,2026-04-30,  Aarav Patil,user933@mail.com,West,Books,U.P.I,3.0,4999.0,15.0
+1008,2026-01-10,  Isha Kulkarni,user7@mail.com,North,Sports,upi,5.0,499.0,20.0
+1673,08 Sep 2026,ROHAN DESHMUKH,user672@mail.com,West,Books,upi,3.0,199.0,5.0
+1781,2026-08-30,  Aarav Patil,user780@mail.com,east,Electronics,upi,7.0,2999.0,20.0
+1587,2026-06-21,aarav patil,user586@mail.com,East,HOME,upi,5.0,2999.0,15.0
+1945,02/09/2026,Aarav Patil,user944@mail.com,North,electronics,NetBanking,7.0,1499.0,5.0
+1072,2026-02-18,POOJA SHINDE,user71@mail.com,West,Sports,upi,4.0,1499.0,20.0
+1774,2026-05-05,pooja shinde,user773@mail.com,WEST,Home,U.P.I,6.0,4999.0,15.0
+1516,2026-07-09,isha kulkarni,user515@mail.com,South,Home,Card,3.0,999.0,10.0
+1593,2026-10-09,Rohan Deshmukh,user592@mail.com,East,Books,U.P.I,,199.0,5.0
+1505,24/04/2026,pooja shinde,user504@mail.com,north,Books,upi,2.0,999.0,5.0
+1871,2026-11-26,  Vikram More,user870@mail.com,North,electronics,Cash,6.0,2999.0,20.0
+2161,2026-01-26,  Rohan Deshmukh,user1160@mail.com,West,SPORTS,Cash,4.0,499.0,10.0
+1208,2026-10-23,  Rohan Deshmukh,user207@mail.com,NORTH,Clothing ,Card,,199.0,20.0
+1634,2026-01-06,  Sneha Joshi,user633@mail.com,south,Electronics ,upi,4.0,2999.0,15.0
+2146,2026-01-12,,user1145@mail.com,east,Home,NetBanking,4.0,999.0,15.0
+1177,2026-02-05,VIKRAM MORE,user176@mail.com,North,Electronics ,Cash,7.0,2999.0,10.0
+1862,2026-07-20,ISHA KULKARNI,user861@mail.com,West,Sports,Card,6.0,499.0,20.0
+1692,2026-09-29,isha kulkarni,user691@mail.com,South,Clothing,Cash,6.0,1499.0,
+1356,2026-09-07,  Pooja Shinde,user355@mail.com,south,Books,NetBanking,6.0,1499.0,0.0
+2006,2026-01-16,pooja shinde,user1005@mail.com,west,Home,upi,-3.0,499.0,15.0
+1247,24/03/2026,aarav patil,user246@mail.com,west,Books,NetBanking,7.0,1499.0,5.0
+1526,2026-05-28,Sneha Joshi,user525@mail.com,East,Clothing,U.P.I,1.0,999.0,10.0
+1237,2026-03-17,pooja shinde,invalid-email,West,Home,U.P.I,6.0,199.0,150.0
+1483,2026-03-23,  Vikram More,user482@mail.com, South ,Electronics ,upi,7.0,1499.0,10.0
+1440,2026-01-15,Aarav Patil,user439@mail.com,North,Electronics,NetBanking,7.0,499.0,5.0
+1096,2026-01-06,,user95@mail.com,West,Clothing ,Cash,3.0,4999.0,
+1541,2026-04-18,  Pooja Shinde,user540@mail.com,East,Home ,Card,5.0,999.0,10.0
+1794,2026-05-20,  Vikram More,user793@mail.com,north,Electronics,U.P.I,1.0,999.0,15.0
+1749,2026-02-17,  Sneha Joshi,user748@mail.com,south,Electronics,Card,4.0,499.0,10.0
+2182,2026-07-05,Isha Kulkarni,user1181@mail.com,east,books,upi,5.0,1499.0,10.0
+1163,2026-05-14,Pooja Shinde,user162@mail.com,WEST,BOOKS,upi,3.0,2999.0,20.0
+1300,2026-03-24,rohan deshmukh,user299@mail.com,,Sports ,Card,5.0,1499.0,15.0
+1306,2026-06-14,aarav patil,user305@mail.com,East,Clothing,Cash,5.0,999.0,0.0
+1582,not available,  Vikram More,user581@mail.com,NORTH,Home,Cash,4.0,199.0,0.0
+1525,2026-05-29,VIKRAM MORE,user524@mail.com,east,Books,Cash,,999.0,20.0
+1922,2026-11-22,  Vikram More,user921@mail.com,North,clothing,Cash,,1499.0,15.0
+1716,2026-01-17,Pooja Shinde,user715@mail.com,North,Electronics,Card,3.0,199.0,10.0
+1943,not available,aarav patil,user942@mail.com, North ,home,upi,5.0,499.0,15.0
+2062,2026-10-07,isha kulkarni,user1061@mail.com,West,Home ,NetBanking,7.0,2999.0,5.0
+1682,2026-05-26,aarav patil,user681@mail.com, North ,Books,NetBanking,4.0,999.0,15.0
+1601,2026-07-07,AARAV PATIL,user600@mail.com,SOUTH,Books ,upi,1.0,499.0,0.0
+2034,2026-08-10,  Pooja Shinde,user1033@mail.com,West,Electronics,NetBanking,2.0,4999.0,5.0
+1218,2026-11-26,sneha joshi,user217@mail.com,North,Home,NetBanking,3.0,1499.0,20.0
+1437,2026-02-11,Rohan Deshmukh,user436@mail.com,East,Books,Card,6.0,199.0,15.0
+1081,2026-07-21,Isha Kulkarni,user80@mail.com,East,Sports,Cash,3.0,999.0,20.0
+1891,2026-08-02,rohan deshmukh,user890@mail.com,West,Sports,NetBanking,6.0,4999.0,5.0
+1284,2026-06-03,AARAV PATIL,user283@mail.com,west,Books,Card,4.0,499.0,10.0
+1797,2026-10-12,sneha joshi,user796@mail.com,South,electronics,Cash,1.0,999.0,5.0
+1575,2026-06-01,Rohan Deshmukh,user574@mail.com,West,Electronics,upi,7.0,,10.0
+1335,2026-04-10,  Sneha Joshi,user334@mail.com, West ,clothing,NetBanking,4.0,2999.0,0.0
+1624,2026-07-15,  Sneha Joshi,user623@mail.com, North ,Home ,Card,7.0,999.0,5.0
+1514,2026-02-20,Sneha Joshi,user513@mail.com,West,Home,NetBanking,-3.0,1499.0,20.0
+1689,2026-04-02,Aarav Patil,user688@mail.com,East,Home,Cash,1.0,4999.0,15.0
+1694,2026-10-30,  Isha Kulkarni,user693@mail.com,East,Clothing,NetBanking,6.0,499.0,5.0
+1662,not available,pooja shinde,user661@mail.com,west,Books ,Cash,3.0,2999.0,10.0
+1464,2026-05-24,Sneha Joshi,user463@mail.com,East,Books,upi,3.0,2999.0,5.0
+1446,09/02/2026,Sneha Joshi,user445@mail.com,South,Home,NetBanking,3.0,1499.0,15.0
+1783,05 Aug 2026,SNEHA JOSHI,user782@mail.com,east,Electronics,NetBanking,6.0,1499.0,10.0
+1743,2026-08-02,SNEHA JOSHI,user742@mail.com,East,CLOTHING,Cash,1.0,4999.0,10.0
+1926,2026-11-15,vikram more,user925@mail.com,West,Home ,upi,2.0,999.0,5.0
+2168,27/01/2026,Pooja Shinde,user1167@mail.com,West,Books,Card,4.0,1499.0,15.0
+1775,2026-10-02,  Isha Kulkarni,user774@mail.com, East ,Home,upi,7.0,1499.0,20.0
+1616,2026-05-01,  Vikram More,user615@mail.com,North,Clothing,Card,4.0,2999.0,15.0
+1909,2026-09-13,Vikram More,user908@mail.com,EAST,Electronics,NetBanking,5.0,999.0,15.0
+2171,2026-06-23,Sneha Joshi,user1170@mail.com,West,Electronics,upi,4.0,4999.0,5.0
+1811,2026-04-23,POOJA SHINDE,user810@mail.com, South ,Books,Cash,6.0,1499.0,10.0
+1450,2026-03-10,SNEHA JOSHI,user449@mail.com,,Electronics,U.P.I,6.0,2999.0,15.0
+1202,2026-02-17,  Pooja Shinde,user201@mail.com,East,Home ,Cash,6.0,,20.0
+1974,2026-10-02,SNEHA JOSHI,user973@mail.com, North ,electronics,Card,3.0,999.0,20.0
+1944,2026-04-30,pooja shinde,user943@mail.com,North,home,U.P.I,5.0,1499.0,15.0
+1807,2026-03-30,Pooja Shinde,user806@mail.com,east,Sports,upi,3.0,1499.0,0.0
+1259,2026-10-27,  Sneha Joshi,user258@mail.com,South,home,upi,1.0,,15.0
+1317,2026-04-08,,user316@mail.com,East,Clothing,upi,4.0,199.0,20.0
+1061,2026-09-14,vikram more,user60@mail.com,West,Electronics ,NetBanking,3.0,199.0,0.0
+1013,2026-06-30,Pooja Shinde,,East,Electronics,U.P.I,7.0,499.0,20.0
+2015,2026-06-23,  Pooja Shinde,user1014@mail.com,,ELECTRONICS,NetBanking,7.0,4999.0,15.0
+1401,2026-10-03,pooja shinde,user400@mail.com,South,Clothing,Cash,3.0,999.0,5.0
+1510,2026-09-04,isha kulkarni,user509@mail.com,South,Clothing,Cash,1.0,1499.0,0.0
+1235,2026-06-22,VIKRAM MORE,user234@mail.com,East,Sports,Cash,2.0,1499.0,20.0
+2036,2026-01-14,Sneha Joshi,user1035@mail.com,North,Home,Cash,4.0,4999.0,5.0
+1591,2026-11-08,ISHA KULKARNI,user590@mail.com,West,Electronics,Cash,1.0,2999.0,
+2189,2026-11-13,  Pooja Shinde,user1188@mail.com,WEST,Home,Cash,3.0,999.0,15.0
+1596,2026-06-22,aarav patil,user595@mail.com,west,books,Card,6.0,1499.0,15.0
+1098,2026-02-22,VIKRAM MORE,user97@mail.com,West,Books,NetBanking,1.0,1499.0,20.0
+1764,2026-04-03,Rohan Deshmukh,user763@mail.com,NORTH,Clothing,upi,3.0,499.0,10.0
+2159,2026-01-23,pooja shinde,user1158@mail.com,North,Books,Card,5.0,199.0,15.0
+1133,2026-11-01,Aarav Patil,user132@mail.com,west,Sports,U.P.I,1.0,199.0,20.0
+1761,2026-02-12,Vikram More,user760@mail.com,North,ELECTRONICS,U.P.I,3.0,4999.0,10.0
+1287,2026-04-25,Isha Kulkarni,user286@mail.com,South,Home,upi,,1499.0,
+1903,2026-07-04,rohan deshmukh,user902@mail.com,EAST,sports,NetBanking,4.0,199.0,
+1793,2026-10-30,rohan deshmukh,user792@mail.com,east,Home ,Card,7.0,4999.0,5.0
+1034,2026-08-10,Rohan Deshmukh,user33@mail.com,East,Books,Card,3.0,499.0,0.0
+1426,2026-06-18,Isha Kulkarni,user425@mail.com,North,Books,U.P.I,1.0,499.0,15.0
+1832,2026-05-29,  Rohan Deshmukh,user831@mail.com,North,Clothing,Card,3.0,2999.0,20.0
+1103,2026-09-28,pooja shinde,user102@mail.com,West,Electronics,NetBanking,7.0,499.0,20.0
+1617,2026-09-12,ROHAN DESHMUKH,user616@mail.com,West,Books,NetBanking,3.0,4999.0,20.0
+1698,2026-01-06,Rohan Deshmukh,user697@mail.com,East,Sports,U.P.I,7.0,4999.0,20.0
+2183,2026-01-15,Sneha Joshi,,,Home ,Cash,2.0,499.0,0.0
+1294,2026-09-08,Sneha Joshi,user293@mail.com,South,Sports,upi,7.0,2999.0,0.0
+1132,06 Mar 2026,vikram more,user131@mail.com,North,ELECTRONICS,Cash,2.0,1499.0,
+1371,2026-02-19,VIKRAM MORE,user370@mail.com,North,Sports,Card,1.0,,10.0
+1506,2026-11-03,Sneha Joshi,user505@mail.com,SOUTH,Books ,Cash,5.0,1499.0,15.0
+1087,2026-08-28,Aarav Patil,user86@mail.com,North,Clothing,Cash,2.0,999.0,5.0
+1355,not available,Pooja Shinde,user354@mail.com,North,Sports,Card,4.0,999.0,10.0
+1197,2026-06-08,,user196@mail.com,South,Sports,Card,4.0,999.0,15.0
+1858,2026-04-17,Aarav Patil,user857@mail.com,South,sports,Cash,2.0,4999.0,10.0
+1391,2026-08-03,aarav patil,user390@mail.com,north,Books,Card,1.0,1499.0,0.0
+1569,2026-07-01,Vikram More,user568@mail.com,East,Home,Card,7.0,999.0,
+2113,2026-04-29,  Rohan Deshmukh,user1112@mail.com,West,Home,Card,1.0,199.0,20.0
+1557,2026-11-13,aarav patil,user556@mail.com, East ,Home,Cash,3.0,199.0,0.0
+1342,2026-07-01,AARAV PATIL,user341@mail.com,South,Books,upi,1.0,2999.0,15.0
+1400,2026-10-16,ROHAN DESHMUKH,user399@mail.com,East,CLOTHING,Cash,4.0,199.0,15.0
+1814,2026-08-22,ISHA KULKARNI,user813@mail.com,North,Home,Card,6.0,199.0,15.0
+1233,01 Jan 2026,  Sneha Joshi,user232@mail.com, North ,Home,upi,7.0,2999.0,10.0
+1637,not available,Sneha Joshi,user636@mail.com,East,Sports,Card,6.0,4999.0,10.0
+1936,2026-02-08,  Sneha Joshi,user935@mail.com,South,Sports,Card,2.0,4999.0,10.0
+1387,2026-10-08,VIKRAM MORE,user386@mail.com,WEST,home,Card,5.0,499.0,20.0
+1971,2026-08-17,Sneha Joshi,user970@mail.com,South,Sports,NetBanking,6.0,4999.0,10.0
+2148,2026-01-07,isha kulkarni,user1147@mail.com,South,Books,U.P.I,2.0,1499.0,0.0
+1920,2026-09-27,sneha joshi,user919@mail.com,EAST,books,Cash,5.0,4999.0,0.0
+1231,2026-03-12,  Pooja Shinde,user230@mail.com,WEST,sports,U.P.I,2.0,199.0,0.0
+1959,2026-05-14,VIKRAM MORE,user958@mail.com,West,Sports,NetBanking,2.0,1499.0,5.0
+1313,2026-01-12,VIKRAM MORE,user312@mail.com,South,BOOKS,Cash,,2999.0,5.0
+1776,2026-08-24,Sneha Joshi,user775@mail.com,South,Home,Cash,5.0,999.0,15.0
+1965,2026-06-19,Pooja Shinde,user964@mail.com,,Sports ,Cash,5.0,2999.0,0.0
+2132,2026-11-22,aarav patil,user1131@mail.com,South,Electronics ,Cash,6.0,1499.0,5.0
+2084,2026-05-28,ROHAN DESHMUKH,user1083@mail.com,NORTH,Home ,upi,3.0,499.0,0.0
+1700,2026-03-07,isha kulkarni,user699@mail.com,South,Books,Cash,1.0,999.0,10.0
+1309,2026-06-26,Vikram More,user308@mail.com,South,Sports ,U.P.I,2.0,999.0,5.0
+1447,2026-09-18,Isha Kulkarni,user446@mail.com,south,Books,Card,7.0,4999.0,15.0
+1951,2026-05-18,SNEHA JOSHI,user950@mail.com,South,books,Card,1.0,999999.0,0.0
+1543,28/06/2026,  Pooja Shinde,user542@mail.com,west,clothing,upi,4.0,1499.0,20.0
+1555,2026-08-21,Vikram More,user554@mail.com,East,Clothing ,Card,3.0,,0.0
+2099,10 Sep 2026,  Vikram More,user1098@mail.com, West ,electronics,NetBanking,1.0,4999.0,20.0
+2014,2026-07-12,  Sneha Joshi,user1013@mail.com,East,sports,Cash,7.0,2999.0,20.0
+1014,2026-01-24,aarav patil,user13@mail.com,,Sports,U.P.I,2.0,1499.0,15.0
+2017,2026-02-03,  Pooja Shinde,user1016@mail.com,,Books,upi,6.0,,
+1842,2026-07-23,  Rohan Deshmukh,user841@mail.com,east,Home,upi,5.0,999.0,0.0
+1417,2026-03-03,  Sneha Joshi,user416@mail.com,West,Clothing ,NetBanking,4.0,2999.0,10.0
+1647,12 Jan 2026,Sneha Joshi,user646@mail.com,EAST,ELECTRONICS,upi,7.0,499.0,5.0
+1724,2026-05-14,  Sneha Joshi,user723@mail.com,EAST,Home,NetBanking,3.0,999.0,10.0
+1149,2026-04-29,SNEHA JOSHI,user148@mail.com,NORTH,Sports,NetBanking,2.0,199.0,
+1553,2026-01-27,ISHA KULKARNI,user552@mail.com,South,Electronics ,Cash,5.0,2999.0,15.0
+1280,2026-08-14,AARAV PATIL,user279@mail.com,West,Electronics,NetBanking,3.0,4999.0,10.0
+1813,2026-08-24,VIKRAM MORE,user812@mail.com,West,Books,Card,7.0,1499.0,10.0
+1318,2026-04-28,vikram more,user317@mail.com,SOUTH,Home,Cash,6.0,999999.0,0.0
+1955,2026-04-19,vikram more,user954@mail.com, North ,Books,Cash,2.0,1499.0,0.0
+1350,2026-09-16,  Sneha Joshi,user349@mail.com,SOUTH,Electronics,upi,3.0,1499.0,10.0
+2003,not available,vikram more,user1002@mail.com,north,Clothing,U.P.I,1.0,1499.0,10.0
+1227,2026-07-28,vikram more,user226@mail.com,east,Sports ,upi,1.0,499.0,0.0
+1935,06 Jan 2026,Vikram More,user934@mail.com,SOUTH,Electronics,Cash,6.0,4999.0,0.0
+1179,2026-06-25,Sneha Joshi,user178@mail.com,EAST,Sports,Cash,5.0,4999.0,15.0
+1760,2026-03-15,  Isha Kulkarni,user759@mail.com,South,Books,NetBanking,7.0,4999.0,0.0
+1948,2026-05-30,aarav patil,user947@mail.com,SOUTH,Home,NetBanking,5.0,999.0,0.0
+2049,2026-05-11,  Isha Kulkarni,user1048@mail.com,West,Electronics,Card,6.0,4999.0,15.0
+1613,2026-06-21,Aarav Patil,user612@mail.com, West ,Electronics,Cash,7.0,1499.0,15.0
+1917,2026-09-30,aarav patil,user916@mail.com,West,Home,Cash,5.0,999.0,15.0
+1685,2026-02-14,  Aarav Patil,user684@mail.com,East,ELECTRONICS,Card,2.0,4999.0,
+1320,2026-08-31,isha kulkarni,user319@mail.com,South,Electronics,U.P.I,1.0,999.0,15.0
+2056,not available,  Pooja Shinde,user1055@mail.com, West ,Electronics ,Card,5.0,199.0,20.0
+1998,2026-08-13,  Isha Kulkarni,user997@mail.com,North,ELECTRONICS,Card,4.0,1499.0,10.0
+1918,2026-03-29,POOJA SHINDE,user917@mail.com,East,Sports,Card,6.0,4999.0,20.0
+2035,2026-11-03,VIKRAM MORE,user1034@mail.com,,Home,upi,2.0,199.0,5.0
+1204,27 May 2026,  Sneha Joshi,user203@mail.com,EAST,Clothing ,NetBanking,6.0,199.0,5.0
+1870,2026-05-03,rohan deshmukh,user869@mail.com,South,Books,upi,6.0,499.0,0.0
+1285,2026-09-24,vikram more,user284@mail.com,North,Home,Card,7.0,199.0,20.0
+1527,2026-09-15,AARAV PATIL,user526@mail.com,east,Electronics ,NetBanking,6.0,2999.0,20.0
+1684,2026-03-12,rohan deshmukh,user683@mail.com,South,home,Cash,3.0,1499.0,0.0
+1607,2026-01-07,SNEHA JOSHI,user606@mail.com,south,Home,Cash,7.0,4999.0,150.0
+1940,2026-01-07,AARAV PATIL,invalid-email,West,Electronics,Cash,7.0,2999.0,10.0
+2101,2026-02-25,  Aarav Patil,user1100@mail.com,,Sports,NetBanking,1.0,499.0,5.0
+1009,2026-06-10,SNEHA JOSHI,user8@mail.com,west,SPORTS,Cash,4.0,499.0,10.0
+1651,2026-06-29,  Sneha Joshi,user650@mail.com,West,Home ,U.P.I,2.0,499.0,20.0
+1736,not available,Vikram More,user735@mail.com,West,electronics,Cash,6.0,999.0,15.0
+1214,29 Apr 2026,VIKRAM MORE,user213@mail.com,NORTH,Books,Card,5.0,4999.0,10.0
+2131,2026-10-31,Sneha Joshi,user1130@mail.com,north,Sports,Cash,6.0,199.0,15.0
+1753,2026-07-28,rohan deshmukh,user752@mail.com,West,Sports,U.P.I,5.0,1499.0,10.0
+1821,2026-05-07,Pooja Shinde,user820@mail.com,West,Books,upi,1.0,999.0,15.0
+1734,2026-03-23,ROHAN DESHMUKH,user733@mail.com,SOUTH,Clothing,Card,5.0,4999.0,10.0
+1471,2026-10-05,  Pooja Shinde,user470@mail.com,North,Books,U.P.I,3.0,1499.0,0.0
+1199,2026-07-03,sneha joshi,user198@mail.com,West,Books,NetBanking,7.0,1499.0,0.0
+1566,11 Jun 2026,pooja shinde,user565@mail.com, East ,Clothing,Cash,7.0,2999.0,
+1470,2026-11-17,SNEHA JOSHI,user469@mail.com,North,sports,Card,2.0,1499.0,15.0
+2149,2026-05-09,AARAV PATIL,user1148@mail.com,east,Clothing,Card,3.0,999.0,20.0
+1465,not available,vikram more,user464@mail.com,West,books,Cash,7.0,499.0,0.0
+1638,2026-07-17,  Rohan Deshmukh,user637@mail.com,South,Electronics ,upi,1.0,,0.0
+1521,21 Mar 2026,VIKRAM MORE,user520@mail.com,south,sports,Card,-3.0,199.0,15.0
+2088,04/06/2026,ROHAN DESHMUKH,user1087@mail.com,North,Electronics,NetBanking,,2999.0,10.0
+1194,not available,Aarav Patil,user193@mail.com,North,Electronics ,Card,7.0,499.0,10.0
+2115,2026-05-22,  Aarav Patil,user1114@mail.com,North,electronics,Cash,5.0,499.0,5.0
+1757,2026-07-18,  Pooja Shinde,user756@mail.com,South,Home ,upi,2.0,2999.0,10.0
+1665,05/10/2026,Pooja Shinde,user664@mail.com, West ,Books,NetBanking,5.0,1499.0,0.0
+1597,2026-07-15,Vikram More,user596@mail.com,,Home,NetBanking,3.0,199.0,5.0
+1288,2026-09-22,Isha Kulkarni,user287@mail.com,EAST,Clothing,upi,7.0,2999.0,20.0
+1656,2026-03-02,sneha joshi,user655@mail.com,South,Sports ,upi,4.0,999.0,5.0
+1223,16/10/2026,  Sneha Joshi,user222@mail.com,east,Home,Card,5.0,199.0,
+1245,2026-10-06,Sneha Joshi,user244@mail.com, East ,Home,NetBanking,2.0,2999.0,10.0
+1229,2026-04-22,ROHAN DESHMUKH,user228@mail.com,North,sports,Cash,3.0,499.0,10.0
+2022,2026-11-20,  Vikram More,user1021@mail.com,West,Home ,Cash,4.0,2999.0,0.0
+1889,2026-04-20,ROHAN DESHMUKH,user888@mail.com,south,HOME,NetBanking,6.0,499.0,5.0
+1134,2026-01-21,rohan deshmukh,user133@mail.com,South,Home,Card,1.0,2999.0,15.0
+1550,2026-08-17,Isha Kulkarni,user549@mail.com,South,Books,upi,7.0,4999.0,5.0
+1332,2026-06-21,vikram more,user331@mail.com,West,Home,Card,7.0,4999.0,
+1127,2026-05-21,aarav patil,user126@mail.com,WEST,BOOKS,upi,5.0,499.0,20.0
+1502,01 May 2026,ROHAN DESHMUKH,user501@mail.com,North,Sports,Card,2.0,199.0,10.0
+1696,2026-02-12,VIKRAM MORE,user695@mail.com,East,Sports,upi,6.0,499.0,10.0
+1579,2026-06-07,  Aarav Patil,user578@mail.com,West,Clothing,upi,2.0,1499.0,5.0
+1248,2026-07-30,VIKRAM MORE,user247@mail.com,NORTH,Clothing,Cash,5.0,999.0,5.0
+1427,2026-04-06,AARAV PATIL,user426@mail.com,East,home,Cash,7.0,4999.0,0.0
+1213,2026-01-24,aarav patil,,North,Electronics,NetBanking,,4999.0,15.0
+1592,2026-09-21,ISHA KULKARNI,user591@mail.com,EAST,Electronics ,U.P.I,1.0,,0.0
+1995,2026-11-18,pooja shinde,user994@mail.com,East,Home,Card,2.0,999.0,0.0
+1932,2026-03-17,  Isha Kulkarni,user931@mail.com,WEST,Books,Cash,1.0,1499.0,15.0
+1725,2026-02-07,  Isha Kulkarni,user724@mail.com, West ,Electronics,Card,2.0,1499.0,10.0
+2063,2026-11-11,ISHA KULKARNI,user1062@mail.com,West,BOOKS,Card,7.0,4999.0,150.0
+2009,2026-09-28,  Rohan Deshmukh,user1008@mail.com,West,CLOTHING,Cash,5.0,2999.0,20.0
+2027,2026-06-13,  Isha Kulkarni,user1026@mail.com,East,Books,U.P.I,4.0,999.0,0.0
+1910,2026-01-08,VIKRAM MORE,user909@mail.com,south,ELECTRONICS,upi,2.0,499.0,
+2193,2026-04-07,  Rohan Deshmukh,user1192@mail.com, South ,Sports ,NetBanking,1.0,4999.0,15.0
+2086,2026-06-08,AARAV PATIL,user1085@mail.com, West ,clothing,NetBanking,5.0,499.0,15.0
+1658,10 Jul 2026,Isha Kulkarni,user657@mail.com,East,Clothing,U.P.I,4.0,499.0,10.0
+1347,2026-07-09,  Pooja Shinde,user346@mail.com,NORTH,Books ,Cash,1.0,1499.0,20.0
+1744,12 Mar 2026,aarav patil,user743@mail.com,East,Sports,Card,5.0,4999.0,20.0
+1855,2026-08-15,  Isha Kulkarni,user854@mail.com,East,home,U.P.I,5.0,2999.0,5.0
+1359,2026-05-02,  Isha Kulkarni,user358@mail.com,East,clothing,upi,6.0,499.0,15.0
+1538,2026-08-11,vikram more,invalid-email,South,Electronics,Cash,1.0,999.0,20.0
+1937,2026-02-09,sneha joshi,user936@mail.com,West,Clothing,Cash,1.0,2999.0,15.0
+1668,17/01/2026,Rohan Deshmukh,user667@mail.com,West,Electronics,U.P.I,2.0,4999.0,150.0
+1310,19/07/2026,aarav patil,user309@mail.com,,Sports,Card,4.0,499.0,10.0
+2061,2026-05-28,sneha joshi,user1060@mail.com,East,Clothing,NetBanking,7.0,2999.0,10.0
+1354,2026-10-25,SNEHA JOSHI,user353@mail.com,South,books,upi,3.0,2999.0,20.0
+1366,2026-05-07,,user365@mail.com,south,Home,NetBanking,3.0,499.0,15.0
+1442,2026-11-24,SNEHA JOSHI,user441@mail.com,north,Books,NetBanking,4.0,199.0,15.0
+2140,2026-05-11,Aarav Patil,user1139@mail.com,North,Home,U.P.I,4.0,1499.0,0.0
+2085,30/08/2026,vikram more,user1084@mail.com,West,sports,Cash,7.0,199.0,15.0
+1425,2026-10-08,Sneha Joshi,user424@mail.com,South,Sports,U.P.I,6.0,2999.0,15.0
+2162,2026-07-29,,user1161@mail.com,NORTH,Books,NetBanking,1.0,199.0,10.0
+1992,2026-10-31,Rohan Deshmukh,user991@mail.com,South,Electronics,Cash,7.0,2999.0,10.0
+1949,2026-06-12,ISHA KULKARNI,user948@mail.com,East,Clothing,Cash,6.0,499.0,10.0
+1220,2026-02-17,  Rohan Deshmukh,user219@mail.com,EAST,Books,U.P.I,4.0,199.0,0.0
+2117,2026-02-06,Vikram More,user1116@mail.com,East,Clothing,Cash,,4999.0,5.0
+1435,not available,  Vikram More,user434@mail.com,North,Books,Cash,3.0,1499.0,15.0
+1105,2026-10-10,Isha Kulkarni,user104@mail.com,,Clothing,NetBanking,6.0,499.0,20.0
+2106,2026-04-02,Rohan Deshmukh,user1105@mail.com,South,sports,Cash,5.0,2999.0,5.0
+1109,2026-03-05,ROHAN DESHMUKH,user108@mail.com,West,books,Cash,5.0,4999.0,15.0
+1262,2026-10-29,Vikram More,user261@mail.com,north,Electronics,NetBanking,3.0,2999.0,10.0
+1737,2026-03-21,Isha Kulkarni,user736@mail.com, South ,electronics,Card,7.0,999.0,0.0
+2114,2026-01-15,sneha joshi,user1113@mail.com, North ,Books,Card,5.0,499.0,15.0
+1477,2026-09-27,Aarav Patil,user476@mail.com,EAST,Clothing,NetBanking,4.0,199.0,10.0
+1795,2026-11-19,  Rohan Deshmukh,user794@mail.com,East,Clothing,upi,2.0,1499.0,0.0
+1439,2026-05-22,VIKRAM MORE,user438@mail.com, West ,BOOKS,upi,7.0,1499.0,5.0
+1699,2026-11-18,rohan deshmukh,user698@mail.com,west,Home,Card,1.0,999.0,15.0
+1878,2026-03-27,ISHA KULKARNI,user877@mail.com,WEST,Sports ,Card,5.0,499.0,0.0
+1196,2026-11-03,ROHAN DESHMUKH,user195@mail.com,north,home,NetBanking,2.0,999.0,
+1323,2026-02-12,Aarav Patil,,South,Electronics,Cash,3.0,2999.0,15.0
+1562,22 Feb 2026,Isha Kulkarni,user561@mail.com,WEST,HOME,NetBanking,1.0,499.0,10.0
+1038,2026-09-27,  Vikram More,user37@mail.com,West,Electronics,Card,2.0,4999.0,0.0
+1840,2026-02-20,  Sneha Joshi,user839@mail.com,West,Clothing ,upi,5.0,999.0,15.0
+1664,2026-04-15,Vikram More,user663@mail.com,West,Sports,Cash,4.0,4999.0,10.0
+1808,2026-04-24,Sneha Joshi,user807@mail.com,south,Books,NetBanking,7.0,4999.0,15.0
+1487,2026-09-12,Rohan Deshmukh,,North,Clothing,Cash,1.0,1499.0,15.0
+1778,2026-09-19,  Vikram More,user777@mail.com,West,Books,Cash,6.0,4999.0,15.0
+1771,2026-09-29,aarav patil,user770@mail.com,,books,upi,3.0,1499.0,10.0
+1721,2026-03-17,Sneha Joshi,user720@mail.com,North,Electronics ,Card,7.0,4999.0,5.0
+1304,2026-05-09,rohan deshmukh,user303@mail.com, West ,BOOKS,Cash,6.0,1499.0,
+1183,not available,ISHA KULKARNI,user182@mail.com,West,Home,NetBanking,6.0,999.0,20.0
+1654,2026-05-01,ROHAN DESHMUKH,user653@mail.com,WEST,Clothing,U.P.I,7.0,4999.0,15.0
+1896,2026-09-12,rohan deshmukh,user895@mail.com, West ,Books ,NetBanking,3.0,4999.0,20.0
+1362,23/04/2026,sneha joshi,user361@mail.com, East ,ELECTRONICS,Cash,2.0,199.0,20.0
+1693,2026-09-10,pooja shinde,user692@mail.com,East,Sports,Card,6.0,199.0,20.0
+1173,2026-11-26,Aarav Patil,user172@mail.com,north,Sports,Card,2.0,1499.0,5.0
+1568,2026-04-20,VIKRAM MORE,user567@mail.com,NORTH,clothing,U.P.I,4.0,999.0,20.0
+1640,2026-03-16,AARAV PATIL,user639@mail.com,South,Sports,Card,3.0,4999.0,5.0
+1085,2026-05-26,Rohan Deshmukh,user84@mail.com,West,Sports,NetBanking,2.0,1499.0,20.0
+1130,2026-09-01,  Rohan Deshmukh,user129@mail.com,South,Home,Card,7.0,2999.0,0.0
+1124,2026-10-04,sneha joshi,user123@mail.com,East,Electronics,Cash,2.0,1499.0,5.0
+1780,2026-07-22,  Aarav Patil,user779@mail.com,West,sports,U.P.I,6.0,4999.0,10.0
+2032,2026-08-17,SNEHA JOSHI,user1031@mail.com,west,electronics,Card,1.0,2999.0,20.0
+1829,2026-02-19,SNEHA JOSHI,user828@mail.com,North,Electronics ,NetBanking,5.0,4999.0,15.0
+1499,2026-01-20,  Sneha Joshi,user498@mail.com,South,clothing,upi,3.0,199.0,15.0
+1139,2026-09-02,  Pooja Shinde,user138@mail.com, North ,sports,Card,7.0,499.0,0.0
+1501,2026-03-01,Aarav Patil,user500@mail.com,NORTH,Clothing ,Card,6.0,4999.0,20.0
+1532,2026-10-15,  Vikram More,user531@mail.com,North,Clothing ,Cash,7.0,,
+2163,2026-11-23,  Pooja Shinde,user1162@mail.com,South,Home,upi,7.0,1499.0,0.0
+1356,2026-09-07,  Pooja Shinde,user355@mail.com,south,Books,NetBanking,6.0,1499.0,0.0
+1839,28 May 2026,isha kulkarni,user838@mail.com,West,Electronics,U.P.I,4.0,1499.0,5.0
+1489,2026-08-17,Sneha Joshi,user488@mail.com,North,Electronics,upi,6.0,199.0,
+1644,2026-02-12,vikram more,user643@mail.com,West,home,NetBanking,2.0,,20.0
+2173,2026-02-27,Isha Kulkarni,user1172@mail.com,South,CLOTHING,Card,3.0,2999.0,20.0
+1493,2026-08-08,vikram more,user492@mail.com,South,Sports,upi,2.0,4999.0,5.0
+1788,2026-08-22,Pooja Shinde,user787@mail.com,South,Clothing,upi,3.0,1499.0,5.0
+1357,2026-02-02,  Rohan Deshmukh,user356@mail.com,north,HOME,NetBanking,5.0,2999.0,20.0
+1927,2026-04-19,  Pooja Shinde,user926@mail.com,NORTH,Home ,NetBanking,5.0,4999.0,10.0
+1676,2026-11-12,  Vikram More,user675@mail.com,East,Sports,NetBanking,7.0,2999.0,10.0
+1043,2026-02-14,  Pooja Shinde,user42@mail.com,,Home,Card,4.0,199.0,5.0
+2068,2026-11-17,rohan deshmukh,user1067@mail.com,,Clothing,Card,5.0,2999.0,0.0
+1904,2026-05-28,ISHA KULKARNI,user903@mail.com,north,Clothing,Card,4.0,4999.0,5.0
+1823,2026-05-29,  Pooja Shinde,user822@mail.com,east,CLOTHING,upi,4.0,499.0,15.0
+1600,2026-05-12,AARAV PATIL,user599@mail.com,North,Electronics,upi,4.0,1499.0,0.0
+2165,2026-08-30,POOJA SHINDE,user1164@mail.com,North,Books,Cash,4.0,499.0,20.0
+1276,23/01/2026,sneha joshi,user275@mail.com,north,Home,Card,6.0,999.0,0.0
+1094,2026-04-22,Pooja Shinde,user93@mail.com,South,home,Card,3.0,199.0,0.0
+1991,2026-10-29,Aarav Patil,user990@mail.com,South,HOME,NetBanking,6.0,1499.0,20.0
+1282,2026-02-17,Aarav Patil,user281@mail.com,South,Books ,Cash,5.0,499.0,0.0
+1547,2026-03-03,Pooja Shinde,,South,Sports,Card,5.0,999.0,15.0
+1499,2026-01-20,  Sneha Joshi,user498@mail.com,South,clothing,upi,3.0,199.0,15.0
+1422,2026-06-14,Sneha Joshi,user421@mail.com,East,Clothing ,Card,6.0,499.0,5.0
+1546,26 Aug 2026,SNEHA JOSHI,user545@mail.com,NORTH,Clothing,Card,3.0,2999.0,20.0
+1574,2026-05-12,Isha Kulkarni,user573@mail.com,East,Home,Card,4.0,1499.0,5.0
+1765,2026-03-22,Vikram More,user764@mail.com,south,Home,Card,6.0,1499.0,0.0
+1817,2026-10-23,vikram more,user816@mail.com,West,HOME,upi,4.0,199.0,0.0
+1005,2026-07-14,Isha Kulkarni,user4@mail.com,West,Electronics,upi,7.0,199.0,5.0
+1448,2026-05-19,Vikram More,user447@mail.com,South,Electronics,NetBanking,4.0,2999.0,0.0
+2018,2026-10-25,pooja shinde,user1017@mail.com,south,electronics,U.P.I,6.0,4999.0,10.0
+1767,2026-03-22,rohan deshmukh,user766@mail.com,east,books,U.P.I,5.0,4999.0,15.0
+1456,2026-04-06,Pooja Shinde,user455@mail.com,East,Electronics,NetBanking,5.0,1499.0,10.0
+1453,2026-10-20,rohan deshmukh,user452@mail.com,North,Home,Cash,1.0,2999.0,15.0
+1457,2026-04-09,AARAV PATIL,user456@mail.com,South,ELECTRONICS,upi,3.0,2999.0,10.0
+1328,2026-07-02,ROHAN DESHMUKH,user327@mail.com,South,Clothing,NetBanking,,1499.0,15.0
+2186,2026-01-25,Isha Kulkarni,user1185@mail.com,South,Sports,Cash,3.0,,
+1154,2026-06-12,isha kulkarni,user153@mail.com,East,Home,NetBanking,6.0,1499.0,
+1973,not available,POOJA SHINDE,user972@mail.com,North,Clothing ,Card,2.0,1499.0,15.0
+1754,2026-02-04,Isha Kulkarni,user753@mail.com,South,Sports,Card,5.0,199.0,0.0
+1827,2026-09-19,vikram more,user826@mail.com,South,Sports ,Card,2.0,1499.0,0.0
+1385,2026-03-26,VIKRAM MORE,user384@mail.com,North,Clothing,upi,1.0,499.0,20.0
+1182,2026-03-22,ISHA KULKARNI,user181@mail.com,South,Clothing,Card,6.0,499.0,0.0
+1964,2026-04-12,AARAV PATIL,user963@mail.com,North,clothing,upi,3.0,499.0,20.0
+1956,2026-06-26,POOJA SHINDE,user955@mail.com,West,Home,NetBanking,2.0,1499.0,0.0
+1239,2026-05-01,AARAV PATIL,user238@mail.com, North ,Books,U.P.I,1.0,499.0,5.0
+1402,not available,  Aarav Patil,user401@mail.com,WEST,clothing,upi,3.0,199.0,5.0
+1152,2026-08-28,ISHA KULKARNI,user151@mail.com,South,SPORTS,Cash,3.0,4999.0,15.0
+1324,2026-09-21,rohan deshmukh,user323@mail.com, North ,Electronics,NetBanking,2.0,1499.0,20.0
+1849,2026-09-27,  Aarav Patil,user848@mail.com,south,Sports,Card,1.0,999.0,10.0
+1605,11/10/2026,Pooja Shinde,user604@mail.com,West,Electronics,NetBanking,1.0,2999.0,
+1513,2026-01-03,  Sneha Joshi,user512@mail.com,East,sports,upi,2.0,1499.0,5.0
+2024,2026-05-29,Aarav Patil,, North ,electronics,Card,7.0,999.0,5.0
+1380,2026-05-28,  Isha Kulkarni,user379@mail.com,West,Home,Cash,6.0,499.0,5.0
+1790,2026-10-23,AARAV PATIL,user789@mail.com,South,Home,Cash,1.0,999.0,0.0
+2167,2026-04-04,Rohan Deshmukh,user1166@mail.com,West,Electronics,NetBanking,4.0,999.0,10.0
+1844,2026-07-27,sneha joshi,user843@mail.com,north,clothing,Cash,3.0,499.0,0.0
+2046,2026-06-18,Isha Kulkarni,user1045@mail.com,West,Sports,Cash,5.0,4999.0,10.0
+2013,2026-10-05,  Sneha Joshi,user1012@mail.com,West,Clothing ,Card,3.0,199.0,15.0
+2065,2026-02-13,ISHA KULKARNI,user1064@mail.com,,Books,U.P.I,7.0,,10.0
+1630,2026-05-18,POOJA SHINDE,user629@mail.com,,home,upi,4.0,199.0,
+2178,2026-06-03,ISHA KULKARNI,user1177@mail.com,WEST,Books ,Card,5.0,999.0,20.0
+1551,2026-08-27,SNEHA JOSHI,user550@mail.com,North,Electronics,upi,4.0,1499.0,15.0
+1164,2026-11-19,VIKRAM MORE,user163@mail.com,West,Books,U.P.I,4.0,499.0,15.0
+1758,2026-01-09,isha kulkarni,user757@mail.com,NORTH,Home,U.P.I,5.0,199.0,0.0
+1449,2026-01-18,SNEHA JOSHI,user448@mail.com,,Electronics,upi,1.0,2999.0,
+1834,2026-06-20,  Rohan Deshmukh,user833@mail.com,West,Electronics,NetBanking,1.0,1499.0,5.0
+2155,2026-10-19,AARAV PATIL,user1154@mail.com, East ,Clothing,Card,6.0,1499.0,15.0
+1088,2026-06-04,ROHAN DESHMUKH,user87@mail.com,WEST,home,U.P.I,2.0,199.0,20.0
+1666,2026-05-08,Aarav Patil,user665@mail.com,east,Home,NetBanking,1.0,4999.0,0.0
+1815,21/09/2026,  Sneha Joshi,user814@mail.com,North,ELECTRONICS,upi,2.0,2999.0,
+2139,2026-08-22,ISHA KULKARNI,user1138@mail.com,South,Sports ,NetBanking,6.0,999.0,
+1627,2026-04-25,VIKRAM MORE,user626@mail.com,WEST,electronics,Card,4.0,1499.0,
+1595,2026-11-06,Aarav Patil,user594@mail.com,east,Electronics ,NetBanking,1.0,999.0,5.0
+1520,not available,  Pooja Shinde,user519@mail.com,South,Home,NetBanking,7.0,199.0,20.0
+1924,2026-10-24,ISHA KULKARNI,user923@mail.com, East ,Sports,upi,5.0,4999.0,20.0
+1343,not available,rohan deshmukh,user342@mail.com,West,Electronics ,Card,1.0,4999.0,0.0
+1297,2026-01-26,  Aarav Patil,user296@mail.com,South,books,NetBanking,6.0,1499.0,20.0
+1201,2026-02-28,rohan deshmukh,user200@mail.com,West,Sports ,NetBanking,3.0,499.0,5.0
+1376,2026-07-04,rohan deshmukh,user375@mail.com, North ,ELECTRONICS,Card,2.0,1499.0,15.0
+1100,2026-11-25,isha kulkarni,user99@mail.com,west,Electronics,upi,7.0,199.0,
+1636,2026-01-10,Aarav Patil,user635@mail.com,WEST,Sports,NetBanking,2.0,499.0,10.0
+1825,2026-08-06,Isha Kulkarni,user824@mail.com,West,Electronics,upi,5.0,999.0,0.0
+1337,2026-03-03,POOJA SHINDE,user336@mail.com,North,Books,Cash,5.0,999.0,5.0
+1180,2026-05-14,SNEHA JOSHI,user179@mail.com, South ,books,U.P.I,4.0,499.0,10.0
+1560,2026-06-10,  Aarav Patil,,North,Home,Cash,3.0,2999.0,15.0
+1801,04 Sep 2026,POOJA SHINDE,user800@mail.com,,electronics,Card,1.0,4999.0,5.0
+1119,13/09/2026,vikram more,user118@mail.com,North,Clothing,U.P.I,,999.0,10.0
+2146,2026-01-12,,user1145@mail.com,east,Home,NetBanking,4.0,999.0,15.0
+2091,2026-02-20,aarav patil,user1090@mail.com,North,Books,NetBanking,1.0,499.0,5.0
+1135,16 Feb 2026,POOJA SHINDE,user134@mail.com, West ,Books,NetBanking,4.0,2999.0,0.0
+1486,2026-05-08,AARAV PATIL,user485@mail.com,WEST,books,NetBanking,5.0,1499.0,15.0
+1053,2026-08-26,isha kulkarni,user52@mail.com,SOUTH,Books,NetBanking,7.0,4999.0,20.0
+1361,2026-10-14,isha kulkarni,user360@mail.com,East,Books,NetBanking,3.0,499.0,0.0
+1260,2026-05-11,Sneha Joshi,user259@mail.com, North ,Sports,Cash,6.0,199.0,5.0
+1731,2026-09-04,AARAV PATIL,user730@mail.com, South ,Clothing,Card,7.0,1499.0,20.0
+1719,2026-04-29,Isha Kulkarni,user718@mail.com,West,BOOKS,Cash,1.0,4999.0,15.0
+1330,2026-08-11,SNEHA JOSHI,user329@mail.com,south,Books,NetBanking,2.0,999.0,0.0
+1298,2026-09-18,AARAV PATIL,user297@mail.com,West,Electronics,U.P.I,2.0,1499.0,10.0
+1691,2026-03-20,Aarav Patil,user690@mail.com,East,HOME,upi,3.0,1499.0,20.0
+1023,2026-02-18,Sneha Joshi,user22@mail.com,NORTH,Clothing,Cash,1.0,199.0,0.0
+2100,26/04/2026,,user1099@mail.com,NORTH,Home,NetBanking,5.0,499.0,15.0
+1474,2026-02-22,Pooja Shinde,user473@mail.com, South ,home,upi,1.0,1499.0,10.0
+1283,2026-09-11,Vikram More,user282@mail.com,South,sports,Card,4.0,1499.0,0.0
+1960,2026-04-05,Isha Kulkarni,user959@mail.com,South,Sports,Card,6.0,999.0,
+1650,2026-07-06,Aarav Patil,user649@mail.com,East,Electronics,upi,7.0,499.0,15.0
+1062,2026-06-04,  Pooja Shinde,user61@mail.com, South ,Home,Card,2.0,999999.0,5.0
+2092,2026-04-01,ROHAN DESHMUKH,user1091@mail.com,North,Books,Card,,2999.0,0.0
+2198,2026-05-27,AARAV PATIL,user1197@mail.com,South,Home,Card,7.0,2999.0,0.0
+1886,2026-10-14,Vikram More,user885@mail.com,North,Home ,upi,7.0,4999.0,20.0
+1468,2026-09-01,AARAV PATIL,user467@mail.com,north,Clothing,Card,4.0,199.0,5.0
+1067,2026-11-17,Isha Kulkarni,user66@mail.com,North,Books ,Card,6.0,499.0,10.0
+1452,2026-08-24,Aarav Patil,user451@mail.com,,Home,Cash,4.0,,15.0
+2199,not available,  Rohan Deshmukh,user1198@mail.com, West ,clothing,Cash,2.0,499.0,15.0
+1912,2026-08-12,AARAV PATIL,user911@mail.com,West,Books,NetBanking,4.0,2999.0,5.0
+1996,not available,pooja shinde,user995@mail.com,North,Home,Cash,4.0,1499.0,20.0
+1786,2026-09-08,,user785@mail.com,West,Clothing,U.P.I,5.0,4999.0,15.0
+1144,2026-03-04,pooja shinde,user143@mail.com,South,electronics,Cash,7.0,4999.0,10.0
+1431,24 Oct 2026,VIKRAM MORE,,WEST,Electronics,NetBanking,,999.0,10.0
+1888,2026-07-16,pooja shinde,,East,Books ,upi,2.0,2999.0,5.0
+1185,2026-04-10,Sneha Joshi,user184@mail.com,WEST,sports,Cash,2.0,2999.0,10.0
+2198,2026-05-27,AARAV PATIL,user1197@mail.com,South,Home,Card,7.0,2999.0,0.0
+1820,2026-05-08,ISHA KULKARNI,user819@mail.com,North,Clothing,Card,7.0,499.0,20.0
+2002,2026-03-23,VIKRAM MORE,,West,Clothing,Card,7.0,2999.0,5.0
+1479,2026-09-07,Aarav Patil,user478@mail.com,South,Electronics,upi,3.0,4999.0,150.0
+1533,2026-08-19,  Pooja Shinde,user532@mail.com,,Home,NetBanking,5.0,999.0,5.0
+1410,2026-05-22,isha kulkarni,user409@mail.com,North,Clothing,Card,6.0,2999.0,10.0
+1906,2026-07-29,ISHA KULKARNI,user905@mail.com,West,BOOKS,Card,1.0,2999.0,10.0
+1558,2026-02-24,Pooja Shinde,user557@mail.com,South,home,upi,3.0,4999.0,15.0
+1860,01/08/2026,pooja shinde,user859@mail.com,South,Home,upi,3.0,4999.0,20.0
+1481,2026-09-05,  Rohan Deshmukh,user480@mail.com,East,Books,Cash,3.0,999.0,5.0
+1121,2026-06-14,pooja shinde,user120@mail.com,North,Books,Card,3.0,499.0,10.0
+1090,27/10/2026,  Aarav Patil,user89@mail.com,West,Home,Cash,,199.0,
+2196,2026-02-25,Rohan Deshmukh,user1195@mail.com,south,Clothing,Cash,,199.0,0.0
+1853,18 Nov 2026,Rohan Deshmukh,user852@mail.com,North,Electronics,U.P.I,6.0,1499.0,15.0
+1108,2026-01-12,Pooja Shinde,user107@mail.com,West,Home,Cash,2.0,499.0,10.0
+1473,2026-10-26,Pooja Shinde,user472@mail.com,North,books,upi,7.0,1499.0,20.0
+1159,2026-03-22,  Sneha Joshi,user158@mail.com,North,electronics,Cash,2.0,1499.0,0.0
+1267,2026-10-28,POOJA SHINDE,user266@mail.com,north,Home,upi,1.0,4999.0,20.0
+2051,not available,vikram more,user1050@mail.com,east,Clothing,Cash,5.0,,5.0
+2108,2026-11-02,Pooja Shinde,user1107@mail.com,north,electronics,Card,1.0,499.0,0.0
+1857,2026-10-13,vikram more,user856@mail.com,EAST,Books,upi,2.0,4999.0,10.0
+1250,2026-04-18,  Vikram More,user249@mail.com,East,Sports,Card,4.0,4999.0,5.0
+1972,2026-04-18,,user971@mail.com,South,Books,NetBanking,5.0,1499.0,20.0
+2048,2026-09-25,Aarav Patil,user1047@mail.com, West ,Home,upi,7.0,199.0,15.0
+1421,2026-02-13,vikram more,user420@mail.com,West,clothing,NetBanking,3.0,499.0,5.0
+1141,2026-05-18,Isha Kulkarni,user140@mail.com,,Home,Cash,,1499.0,15.0
+2012,26/10/2026,ROHAN DESHMUKH,user1011@mail.com,East,Books,upi,5.0,199.0,10.0
+1467,2026-06-23,Aarav Patil,user466@mail.com,east,electronics,upi,7.0,199.0,15.0
+1463,2026-08-25,Rohan Deshmukh,user462@mail.com,north,Books,NetBanking,7.0,2999.0,15.0
+1478,17 Jun 2026,Rohan Deshmukh,user477@mail.com,west,BOOKS,Card,7.0,999.0,5.0
+1106,2026-01-19,sneha joshi,user105@mail.com,East,books,Cash,3.0,2999.0,0.0
+1661,10/05/2026,ISHA KULKARNI,user660@mail.com, East ,Sports,U.P.I,2.0,2999.0,15.0
+1151,2026-11-07,pooja shinde,user150@mail.com,East,Home ,Cash,5.0,499.0,
+2067,2026-10-16,isha kulkarni,user1066@mail.com,South,SPORTS,Card,4.0,199.0,5.0
+1612,2026-08-25,ISHA KULKARNI,user611@mail.com, West ,Sports,NetBanking,2.0,199.0,5.0
+1404,2026-01-31,Pooja Shinde,user403@mail.com,West,BOOKS,U.P.I,6.0,2999.0,10.0
+1303,2026-01-12,  Isha Kulkarni,user302@mail.com,SOUTH,Electronics,Cash,3.0,499.0,10.0
+1614,24 May 2026,sneha joshi,user613@mail.com,North,Clothing,upi,2.0,499.0,0.0
+1740,2026-02-10,Vikram More,user739@mail.com, East ,Sports,upi,6.0,999.0,15.0
+1125,2026-01-03,  Vikram More,user124@mail.com, West ,Home ,NetBanking,3.0,199.0,15.0
+1908,2026-03-17,pooja shinde,user907@mail.com,EAST,BOOKS,Card,7.0,2999.0,20.0
+1349,2026-09-23,Aarav Patil,user348@mail.com,east,books,U.P.I,6.0,199.0,0.0
+1369,2026-08-17,ROHAN DESHMUKH,user368@mail.com,North,Books ,Card,3.0,1499.0,0.0
+1142,not available,POOJA SHINDE,user141@mail.com,North,Home,NetBanking,5.0,999.0,15.0
+1803,2026-01-13,Isha Kulkarni,user802@mail.com,West,Clothing,Card,7.0,2999.0,0.0
+1022,2026-05-02,Sneha Joshi,user21@mail.com,NORTH,Electronics,NetBanking,4.0,499.0,10.0
+2037,2026-10-03,  Pooja Shinde,user1036@mail.com,East,Sports,Card,7.0,,15.0
+1704,2026-08-15,Pooja Shinde,user703@mail.com,EAST,Clothing,NetBanking,5.0,199.0,20.0
+1707,2026-08-09,vikram more,user706@mail.com,East,Home,NetBanking,2.0,4999.0,0.0
+1050,2026-04-27,VIKRAM MORE,user49@mail.com, West ,Electronics ,Card,1.0,999.0,20.0
+1655,2026-08-11,VIKRAM MORE,user654@mail.com,South,Electronics,Cash,3.0,199.0,
+1792,15/09/2026,  Aarav Patil,user791@mail.com,West,sports,NetBanking,5.0,199.0,5.0
+1062,2026-06-04,  Pooja Shinde,user61@mail.com, South ,Home,Card,2.0,999999.0,5.0
+1670,2026-07-02,rohan deshmukh,user669@mail.com,EAST,Electronics,upi,,199.0,5.0
+2096,2026-04-06,SNEHA JOSHI,user1095@mail.com,North,Sports,Cash,5.0,199.0,10.0
+1563,15/03/2026,rohan deshmukh,user562@mail.com,North,Sports,upi,2.0,,10.0
+2000,2026-09-21,AARAV PATIL,user999@mail.com,East,SPORTS,NetBanking,5.0,1499.0,20.0
+2156,2026-11-12,Rohan Deshmukh,user1155@mail.com, South ,Sports ,Cash,3.0,499.0,0.0
+2187,2026-02-27,pooja shinde,user1186@mail.com,North,Books ,Cash,4.0,999.0,20.0
+2136,2026-02-17,isha kulkarni,user1135@mail.com,East,Home,upi,2.0,4999.0,5.0
+1873,2026-02-04,pooja shinde,user872@mail.com,,sports,NetBanking,7.0,999.0,10.0
+1581,2026-09-15,pooja shinde,user580@mail.com,West,Sports,upi,5.0,1499.0,20.0
+2074,2026-07-02,  Pooja Shinde,user1073@mail.com,SOUTH,BOOKS,upi,6.0,1499.0,10.0
+1027,2026-11-25,rohan deshmukh,user26@mail.com,NORTH,Clothing,Cash,7.0,999999.0,15.0
+2052,23/10/2026,AARAV PATIL,user1051@mail.com,West,Electronics,upi,3.0,4999.0,0.0
+2116,2026-10-21,Vikram More,user1115@mail.com,North,Sports,NetBanking,3.0,499.0,5.0
+1026,2026-08-07,  Isha Kulkarni,user25@mail.com,North,Electronics,NetBanking,7.0,4999.0,5.0
+1798,2026-10-21,Pooja Shinde,user797@mail.com,East,SPORTS,NetBanking,4.0,1499.0,15.0
+1078,2026-10-25,,user77@mail.com,West,Home,Card,,199.0,15.0
+1976,2026-01-05,  Sneha Joshi,user975@mail.com,West,books,upi,2.0,999.0,15.0
+1386,2026-07-03,Aarav Patil,user385@mail.com,North,Sports,Card,5.0,2999.0,20.0
+1887,24 Feb 2026,ISHA KULKARNI,user886@mail.com,East,SPORTS,Cash,7.0,2999.0,15.0
+1969,2026-05-05,Pooja Shinde,user968@mail.com,North,Electronics,NetBanking,2.0,1499.0,5.0
+1929,2026-06-30,Vikram More,user928@mail.com,East,home,Cash,4.0,199.0,20.0
+1495,2026-07-27,isha kulkarni,user494@mail.com,South,Books ,U.P.I,4.0,999.0,0.0
+2194,22 Aug 2026,Aarav Patil,user1193@mail.com,west,Home,NetBanking,3.0,1499.0,10.0
+1273,not available,  Vikram More,user272@mail.com, West ,electronics,Cash,1.0,,5.0
+1588,28/10/2026,pooja shinde,user587@mail.com,EAST,Sports,U.P.I,3.0,4999.0,10.0
+1241,2026-01-03,  Aarav Patil,user240@mail.com,West,Clothing,NetBanking,3.0,199.0,10.0
+1311,2026-08-10,ROHAN DESHMUKH,user310@mail.com,West,Clothing,NetBanking,2.0,999.0,5.0
+1054,2026-03-19,ISHA KULKARNI,user53@mail.com,WEST,Books,Card,4.0,1499.0,10.0
+1982,2026-10-13,Sneha Joshi,user981@mail.com,east,Books,upi,,2999.0,
+1395,19/05/2026,Isha Kulkarni,,,Clothing,NetBanking,2.0,499.0,20.0
+2147,2026-03-29,Isha Kulkarni,user1146@mail.com,North,Books ,upi,1.0,2999.0,5.0
+1688,2026-09-04,vikram more,user687@mail.com,East,clothing,upi,6.0,499.0,20.0
+1618,2026-08-06,Vikram More,user617@mail.com,EAST,Clothing,NetBanking,4.0,999.0,
+1286,2026-01-17,isha kulkarni,user285@mail.com,South,Sports ,upi,1.0,199.0,10.0
+2144,2026-06-15,Aarav Patil,user1143@mail.com,East,SPORTS,NetBanking,6.0,999.0,0.0
+1156,2026-10-09,Vikram More,user155@mail.com,SOUTH,Books,Card,2.0,1499.0,10.0
+1418,not available,  Rohan Deshmukh,user417@mail.com,east,Clothing ,Cash,1.0,4999.0,5.0
+1279,2026-11-16,,user278@mail.com,north,Clothing,Cash,-3.0,199.0,5.0
+1843,2026-06-09,aarav patil,user842@mail.com,West,Home ,U.P.I,1.0,2999.0,
+1996,not available,pooja shinde,user995@mail.com,North,Home,Cash,4.0,1499.0,20.0
+2129,11/02/2026,rohan deshmukh,user1128@mail.com,North,Home,upi,3.0,199.0,15.0
+1768,not available,ISHA KULKARNI,user767@mail.com,West,home,NetBanking,4.0,2999.0,
+1379,2026-03-06,Sneha Joshi,user378@mail.com,South,Books,U.P.I,5.0,499.0,10.0
+1307,2026-07-09,Sneha Joshi,user306@mail.com,NORTH,Sports,NetBanking,6.0,2999.0,15.0
+1274,2026-08-20,Isha Kulkarni,user273@mail.com,south,Books,upi,3.0,4999.0,15.0
+1063,2026-08-15,ROHAN DESHMUKH,user62@mail.com,East,home,Cash,1.0,2999.0,5.0
+1261,2026-02-06,SNEHA JOSHI,user260@mail.com,North,Clothing ,Cash,7.0,199.0,0.0
+1683,2026-01-03,  Rohan Deshmukh,user682@mail.com,WEST,Sports,Card,7.0,,5.0
+2164,2026-08-31,  Isha Kulkarni,user1163@mail.com,SOUTH,Home,NetBanking,5.0,4999.0,10.0
+1503,2026-06-26,  Isha Kulkarni,user502@mail.com,West,Clothing,upi,2.0,499.0,20.0
+1958,2026-02-02,AARAV PATIL,user957@mail.com,NORTH,Sports,Card,2.0,1499.0,15.0
+1482,2026-01-18,  Sneha Joshi,user481@mail.com,West,Books ,U.P.I,1.0,4999.0,10.0
+1884,2026-04-14,rohan deshmukh,user883@mail.com,East,Clothing ,NetBanking,2.0,999.0,0.0
+2040,2026-11-01,  Vikram More,user1039@mail.com,south,Sports,U.P.I,7.0,499.0,20.0
+1112,14 Jul 2026,Pooja Shinde,user111@mail.com,North,Books,NetBanking,3.0,999.0,20.0
+1953,22 May 2026,VIKRAM MORE,user952@mail.com,South,Clothing,Cash,1.0,499.0,10.0
+1962,2026-03-15,pooja shinde,user961@mail.com,South,Home,U.P.I,3.0,4999.0,0.0
+1253,2026-02-15,AARAV PATIL,user252@mail.com,South,Electronics,Cash,6.0,2999.0,20.0
+1455,2026-02-13,vikram more,user454@mail.com,east,Sports,upi,7.0,499.0,15.0
+1002,2026-02-12,Pooja Shinde,user1@mail.com,west,ELECTRONICS,NetBanking,,499.0,15.0
+2016,2026-09-17,Sneha Joshi,user1015@mail.com, West ,Sports,upi,5.0,199.0,15.0
+1989,2026-01-27,Aarav Patil,user988@mail.com,East,Electronics,NetBanking,3.0,999.0,10.0
+1913,2026-03-06,  Sneha Joshi,user912@mail.com,east,home,Card,6.0,199.0,5.0
+1326,2026-05-17,aarav patil,user325@mail.com,West,Electronics,Cash,4.0,999.0,5.0
+1198,2026-02-19,ROHAN DESHMUKH,user197@mail.com,West,Electronics,upi,4.0,199.0,20.0
+1210,2026-09-08,VIKRAM MORE,user209@mail.com,WEST,Clothing,NetBanking,6.0,999.0,10.0
+1069,11 Apr 2026,sneha joshi,user68@mail.com,East,BOOKS,NetBanking,1.0,199.0,20.0
+1648,2026-04-22,Vikram More,user647@mail.com, South ,clothing,Cash,3.0,1499.0,15.0
+1979,2026-07-04,  Rohan Deshmukh,user978@mail.com,west,Home,NetBanking,1.0,4999.0,0.0
+1680,2026-08-05,Pooja Shinde,user679@mail.com,East,Books,NetBanking,1.0,999.0,0.0
+1188,2026-06-30,Pooja Shinde,user187@mail.com,South,Clothing,U.P.I,7.0,2999.0,10.0
+1397,2026-06-23,  Vikram More,user396@mail.com,south,books,upi,3.0,999.0,0.0
+1876,2026-06-06,aarav patil,user875@mail.com,EAST,Clothing,NetBanking,5.0,4999.0,10.0
+1065,2026-01-05,  Isha Kulkarni,user64@mail.com,West,electronics,upi,7.0,499.0,0.0
+1331,2026-09-10,Pooja Shinde,user330@mail.com,North,Books,NetBanking,6.0,4999.0,10.0
+1116,2026-04-15,VIKRAM MORE,user115@mail.com,NORTH,Sports,NetBanking,6.0,199.0,0.0
+1955,2026-04-19,vikram more,user954@mail.com, North ,Books,Cash,2.0,1499.0,0.0
+1364,2026-09-05,Sneha Joshi,user363@mail.com,North,Books,U.P.I,1.0,2999.0,10.0
+1314,21/03/2026,VIKRAM MORE,user313@mail.com,North,clothing,Cash,,,10.0
+1129,2026-08-01,Rohan Deshmukh,user128@mail.com,West,Home,NetBanking,2.0,1499.0,20.0
+1441,2026-08-26,SNEHA JOSHI,user440@mail.com,North,Clothing,NetBanking,5.0,199.0,15.0
+1195,2026-07-07,ROHAN DESHMUKH,user194@mail.com,East,Electronics,upi,5.0,1499.0,15.0
+2179,2026-11-08,ISHA KULKARNI,user1178@mail.com,east,Electronics,upi,6.0,1499.0,0.0
+1136,2026-07-17,rohan deshmukh,user135@mail.com, East ,sports,U.P.I,5.0,2999.0,10.0
+2023,2026-02-06,  Vikram More,user1022@mail.com,North,Home,Card,3.0,499.0,10.0
+1225,2026-09-07,pooja shinde,user224@mail.com,WEST,Clothing,Cash,5.0,4999.0,10.0
+1003,2026-09-21,POOJA SHINDE,user2@mail.com,South,Home,NetBanking,7.0,1499.0,15.0
+1564,2026-11-06,POOJA SHINDE,user563@mail.com,,BOOKS,Cash,1.0,2999.0,10.0
+1703,2026-10-11,Isha Kulkarni,user702@mail.com, East ,Books,Cash,3.0,1499.0,5.0
+1243,2026-07-30,  Sneha Joshi,user242@mail.com,East,BOOKS,Card,1.0,199.0,15.0
+1076,2026-03-08,  Sneha Joshi,user75@mail.com,,Electronics,Cash,4.0,4999.0,5.0
+1732,2026-01-11,vikram more,user731@mail.com, North ,Clothing ,upi,,1499.0,15.0
+1735,2026-06-04,VIKRAM MORE,user734@mail.com,,Books,upi,4.0,4999.0,15.0
+1852,2026-11-14,Rohan Deshmukh,user851@mail.com,North,home,Cash,6.0,499.0,15.0
+2120,2026-03-01,Vikram More,user1119@mail.com,west,CLOTHING,upi,6.0,199.0,15.0
+1360,2026-08-01,SNEHA JOSHI,user359@mail.com,West,Sports,Cash,5.0,1499.0,15.0
+1916,2026-10-26,  Vikram More,user915@mail.com,South,Home,Card,2.0,999.0,
+1370,2026-10-17,Rohan Deshmukh,user369@mail.com,East,Electronics,NetBanking,4.0,199.0,15.0
+1977,2026-06-06,AARAV PATIL,user976@mail.com,NORTH,Clothing,Cash,5.0,499.0,15.0
+1338,2026-02-01,Sneha Joshi,user337@mail.com,West,Home,Cash,6.0,999.0,5.0
+2045,2026-02-27,,user1044@mail.com,West,Home,NetBanking,1.0,499.0,
+1007,2026-08-24,POOJA SHINDE,user6@mail.com,North,Sports ,upi,6.0,199.0,20.0
+2058,16 Apr 2026,AARAV PATIL,user1057@mail.com,East,Clothing,Cash,7.0,,15.0
+1892,2026-02-24,vikram more,user891@mail.com,North,Home,NetBanking,7.0,999.0,0.0
+1249,2026-02-23,ISHA KULKARNI,user248@mail.com,south,clothing,U.P.I,4.0,2999.0,0.0
+1528,2026-02-08,  Pooja Shinde,user527@mail.com,West,Home,Cash,6.0,2999.0,5.0
+1763,2026-06-17,pooja shinde,user762@mail.com,East,Books,Cash,4.0,499.0,5.0
+1537,2026-01-14,  Rohan Deshmukh,user536@mail.com,East,Clothing,Card,3.0,4999.0,20.0
+2082,05 Feb 2026,Pooja Shinde,user1081@mail.com,WEST,Books,Card,7.0,999.0,0.0
+1994,2026-03-22,isha kulkarni,user993@mail.com,south,Home,Cash,6.0,199.0,5.0
+1319,03 Nov 2026,isha kulkarni,user318@mail.com,East,clothing,Card,4.0,199.0,15.0
+1057,2026-10-20,VIKRAM MORE,user56@mail.com,East,clothing,U.P.I,5.0,4999.0,5.0
+1384,2026-01-21,VIKRAM MORE,user383@mail.com, West ,Clothing,upi,3.0,999.0,10.0
+1556,16 Nov 2026,Pooja Shinde,user555@mail.com,West,Electronics,Card,4.0,4999.0,20.0
+1358,2026-04-09,isha kulkarni,user357@mail.com,West,Home,Card,3.0,499.0,10.0
+1531,2026-02-16,Pooja Shinde,user530@mail.com,North,Sports ,Card,3.0,499.0,10.0
+1511,2026-08-13,AARAV PATIL,user510@mail.com, West ,Books,U.P.I,,2999.0,0.0
+1547,2026-03-03,Pooja Shinde,,South,Sports,Card,5.0,999.0,15.0
+1830,2026-01-31,VIKRAM MORE,user829@mail.com,East,Clothing,Cash,7.0,2999.0,10.0
+1171,2026-09-13,isha kulkarni,user170@mail.com, West ,Books,upi,2.0,1499.0,15.0
+2041,2026-07-17,Sneha Joshi,user1040@mail.com,North,Books,upi,2.0,999.0,15.0
+2157,2026-09-27,vikram more,,west,CLOTHING,Cash,3.0,4999.0,15.0
+1187,2026-04-06,AARAV PATIL,user186@mail.com,South,Clothing,upi,6.0,1499.0,15.0
+1011,not available,Isha Kulkarni,user10@mail.com,south,Clothing ,NetBanking,4.0,4999.0,15.0
+2078,2026-08-15,VIKRAM MORE,user1077@mail.com,North,Electronics,U.P.I,6.0,999.0,15.0
+1687,2026-11-01,Rohan Deshmukh,user686@mail.com, West ,Home,Cash,7.0,2999.0,15.0
+2142,2026-04-14,SNEHA JOSHI,user1141@mail.com,West,clothing,U.P.I,5.0,999.0,0.0
+1031,2026-04-25,sneha joshi,user30@mail.com,WEST,HOME,U.P.I,3.0,2999.0,20.0
+1628,2026-10-13,isha kulkarni,user627@mail.com,East,Books,Card,3.0,199.0,0.0
+1066,not available,ISHA KULKARNI,user65@mail.com,South,Books,upi,4.0,199.0,15.0
+1190,2026-08-07,aarav patil,user189@mail.com,South,Home,upi,5.0,1499.0,0.0
+1117,2026-04-12,ISHA KULKARNI,user116@mail.com,West,Sports,Card,2.0,999.0,0.0
+1822,2026-05-03,  Rohan Deshmukh,user821@mail.com, South ,books,NetBanking,4.0,1499.0,0.0
+1138,23/10/2026,Aarav Patil,user137@mail.com,,Electronics,Card,,4999.0,5.0
+2076,2026-11-12,AARAV PATIL,user1075@mail.com,North,Clothing,Card,5.0,1499.0,20.0
+1770,2026-10-19,vikram more,user769@mail.com,north,Electronics,U.P.I,3.0,499.0,15.0
+1796,2026-02-13,  Pooja Shinde,user795@mail.com,WEST,Books ,NetBanking,5.0,199.0,0.0
+2028,2026-06-24,Pooja Shinde,user1027@mail.com,West,Sports,U.P.I,3.0,1499.0,15.0
+1701,2026-10-06,  Rohan Deshmukh,user700@mail.com,SOUTH,Home,Cash,1.0,199.0,20.0
+1718,2026-03-24,  Vikram More,user717@mail.com,West,Sports ,Cash,2.0,199.0,10.0
+1957,2026-06-07,  Rohan Deshmukh,user956@mail.com,East,Home,Card,3.0,999.0,15.0
+1049,2026-11-21,Pooja Shinde,user48@mail.com,West,Books,upi,7.0,199.0,0.0
+1215,2026-07-31,  Aarav Patil,user214@mail.com,West,Sports,Card,6.0,999.0,
+1126,2026-06-03,Sneha Joshi,user125@mail.com,East,Clothing,Cash,1.0,999.0,20.0
+1047,2026-09-29,vikram more,user46@mail.com,North,Electronics,NetBanking,6.0,1499.0,10.0
+1257,2026-03-15,Aarav Patil,user256@mail.com,south,sports,upi,7.0,999.0,15.0
+1619,2026-06-05,  Vikram More,user618@mail.com,South,Books,NetBanking,4.0,2999.0,5.0
+1884,2026-04-14,rohan deshmukh,user883@mail.com,East,Clothing ,NetBanking,2.0,999.0,0.0
+1554,2026-05-29,Isha Kulkarni,user553@mail.com,South,sports,Cash,6.0,2999.0,10.0
+1881,2026-10-18,vikram more,user880@mail.com, North ,home,Cash,1.0,999.0,0.0
+1092,19/08/2026,AARAV PATIL,user91@mail.com,East,books,U.P.I,1.0,499.0,10.0
+2128,2026-09-06,VIKRAM MORE,user1127@mail.com,South,Clothing,U.P.I,2.0,4999.0,15.0
+1784,2026-03-01,ROHAN DESHMUKH,user783@mail.com,north,Clothing ,Card,2.0,499.0,5.0
+1017,2026-09-06,Aarav Patil,user16@mail.com,West,Sports ,U.P.I,6.0,2999.0,20.0
+1833,2026-01-16,isha kulkarni,user832@mail.com,NORTH,sports,Cash,2.0,999.0,20.0
+1406,2026-07-24,isha kulkarni,user405@mail.com,South,sports,Cash,6.0,4999.0,15.0
+1914,2026-06-06,rohan deshmukh,user913@mail.com,East,sports,U.P.I,1.0,1499.0,10.0
+1048,2026-06-09,ROHAN DESHMUKH,user47@mail.com,North,Electronics ,U.P.I,1.0,1499.0,15.0
+1158,2026-03-13,Isha Kulkarni,user157@mail.com,South,Clothing,Cash,1.0,199.0,5.0
+2011,2026-04-12,Rohan Deshmukh,user1010@mail.com,south,sports,Card,4.0,199.0,20.0
+2071,2026-03-11,pooja shinde,user1070@mail.com,North,sports,NetBanking,2.0,1499.0,20.0
+1984,2026-07-29,AARAV PATIL,user983@mail.com,South,Electronics,Cash,4.0,199.0,20.0
+1747,22 Apr 2026,sneha joshi,user746@mail.com,North,Home,Cash,5.0,1499.0,0.0
+1542,2026-03-02,Aarav Patil,user541@mail.com,West,Clothing,U.P.I,7.0,999.0,5.0
+1659,2026-08-24,SNEHA JOSHI,user658@mail.com, South ,BOOKS,upi,6.0,1499.0,0.0
+1383,2026-04-06,  Vikram More,user382@mail.com,east,Home,upi,1.0,499.0,5.0
+1219,17 Feb 2026,Vikram More,user218@mail.com,South,Clothing,Cash,,999.0,20.0
+1071,2026-03-21,AARAV PATIL,user70@mail.com,East,Books,NetBanking,4.0,199.0,0.0
+1070,2026-05-22,Sneha Joshi,user69@mail.com,East,Books ,Cash,6.0,499.0,20.0
+1708,2026-06-19,SNEHA JOSHI,user707@mail.com,West,Sports,NetBanking,6.0,999.0,10.0
+1091,2026-07-26,AARAV PATIL,user90@mail.com,North,Electronics,Card,1.0,999.0,0.0
+1675,11 Oct 2026,  Sneha Joshi,user674@mail.com,South,Clothing,Card,5.0,1499.0,15.0
+2077,01 Mar 2026,  Sneha Joshi,user1076@mail.com,West,home,Cash,1.0,2999.0,10.0
+1875,2026-07-31,,user874@mail.com,south,HOME,upi,5.0,199.0,15.0
+1103,2026-09-28,pooja shinde,user102@mail.com,West,Electronics,NetBanking,7.0,499.0,20.0
+1055,2026-07-15,,, North ,Clothing,Card,3.0,499.0,5.0
+2010,2026-11-20,Rohan Deshmukh,user1009@mail.com,East,books,NetBanking,5.0,4999.0,10.0
+1458,2026-03-26,  Aarav Patil,user457@mail.com,North,Electronics,Card,7.0,499.0,15.0
+1615,2026-01-31,isha kulkarni,user614@mail.com,South,Electronics,Card,4.0,4999.0,15.0
+2172,2026-09-08,  Aarav Patil,user1171@mail.com, East ,Home,NetBanking,2.0,2999.0,5.0
+1128,11/02/2026,rohan deshmukh,user127@mail.com,EAST,Clothing,NetBanking,1.0,999.0,5.0
+1669,2026-09-10,  Rohan Deshmukh,user668@mail.com,West,Clothing,U.P.I,7.0,1499.0,20.0
+1110,2026-10-07,Vikram More,user109@mail.com,South,HOME,Card,2.0,999.0,20.0
+1485,2026-10-03,POOJA SHINDE,user484@mail.com,South,Books,upi,,999.0,5.0
+1044,2026-03-09,AARAV PATIL,user43@mail.com,East,home,Cash,6.0,1499.0,10.0
+1423,08 Feb 2026,  Sneha Joshi,user422@mail.com,East,SPORTS,U.P.I,,499.0,0.0
+1594,2026-06-07,AARAV PATIL,user593@mail.com,EAST,Electronics,upi,1.0,999999.0,15.0
+1978,2026-01-02,  Sneha Joshi,user977@mail.com,North,Sports,NetBanking,3.0,999.0,15.0
+2043,06/07/2026,  Aarav Patil,user1042@mail.com,West,Home,NetBanking,4.0,999.0,5.0
+1589,2026-04-23,  Sneha Joshi,user588@mail.com,west,Sports,Cash,4.0,4999.0,20.0
+1810,2026-07-09,Sneha Joshi,user809@mail.com,NORTH,Electronics,upi,7.0,199.0,20.0
+1454,not available,  Rohan Deshmukh,user453@mail.com,WEST,home,NetBanking,2.0,4999.0,0.0
+1818,2026-10-07,Pooja Shinde,user817@mail.com,West,SPORTS,NetBanking,6.0,4999.0,
+1986,2026-08-29,  Sneha Joshi,user985@mail.com,East,Electronics,Cash,4.0,4999.0,20.0
+2145,06/11/2026,  Pooja Shinde,user1144@mail.com,South,Clothing,Card,3.0,499.0,5.0
+1161,2026-06-07,aarav patil,user160@mail.com,EAST,Sports,Cash,6.0,999.0,10.0
+1146,2026-01-31,rohan deshmukh,user145@mail.com,North,Electronics,Cash,5.0,4999.0,15.0
+2197,2026-02-24,ROHAN DESHMUKH,user1196@mail.com,East,Sports,Cash,5.0,,20.0
+1475,2026-03-11,Vikram More,user474@mail.com,east,Home,NetBanking,5.0,999.0,10.0
+1711,2026-08-18,,user710@mail.com,South,Sports,upi,3.0,1499.0,0.0
+1380,2026-05-28,  Isha Kulkarni,user379@mail.com,West,Home,Cash,6.0,499.0,5.0
+1950,2026-09-03,  Aarav Patil,user949@mail.com, West ,Sports,U.P.I,2.0,499.0,0.0
+1290,2026-08-26,  Sneha Joshi,user289@mail.com,East,Sports,U.P.I,2.0,2999.0,10.0
+2005,2026-01-08,  Rohan Deshmukh,user1004@mail.com,South,Home,U.P.I,5.0,2999.0,5.0
+1316,25 Jul 2026,  Isha Kulkarni,user315@mail.com,North,Sports,Card,4.0,2999.0,15.0
+1750,2026-04-12,aarav patil,user749@mail.com,East,Sports ,upi,1.0,4999.0,20.0
+1872,2026-10-21,POOJA SHINDE,user871@mail.com,NORTH,Home ,Cash,7.0,2999.0,10.0
+1789,2026-03-12,ROHAN DESHMUKH,user788@mail.com,west,ELECTRONICS,upi,2.0,199.0,20.0
+1469,2026-06-01,  Vikram More,user468@mail.com,,Books,NetBanking,2.0,4999.0,
+1099,2026-01-02,VIKRAM MORE,user98@mail.com,SOUTH,ELECTRONICS,upi,7.0,999.0,
+1227,2026-07-28,vikram more,user226@mail.com,east,Sports ,upi,1.0,499.0,0.0
+1451,10 Oct 2026,Rohan Deshmukh,user450@mail.com,North,Sports ,Card,4.0,1499.0,15.0
+2175,2026-10-27,Rohan Deshmukh,user1174@mail.com,East,Clothing,upi,5.0,4999.0,0.0
+1382,2026-07-06,Sneha Joshi,user381@mail.com,south,Electronics,Card,2.0,199.0,10.0
+1376,2026-07-04,rohan deshmukh,user375@mail.com, North ,ELECTRONICS,Card,2.0,1499.0,15.0
+1462,2026-09-10,Rohan Deshmukh,user461@mail.com,North,clothing,Cash,3.0,2999.0,20.0
+1816,2026-11-05,  Rohan Deshmukh,user815@mail.com,SOUTH,Clothing,U.P.I,3.0,199.0,20.0
+1864,2026-06-19,AARAV PATIL,user863@mail.com,East,Sports,upi,7.0,499.0,0.0
+2181,2026-03-25,Sneha Joshi,user1180@mail.com,EAST,Books ,upi,2.0,2999.0,0.0
+1649,2026-07-21,  Sneha Joshi,user648@mail.com,West,Books,upi,-3.0,499.0,0.0
+1278,2026-09-24,  Rohan Deshmukh,user277@mail.com,,clothing,Card,5.0,1499.0,10.0
+1983,2026-06-20,  Vikram More,user982@mail.com,North,Home ,Cash,5.0,2999.0,150.0
+1322,2026-04-06,ISHA KULKARNI,user321@mail.com,SOUTH,Electronics ,U.P.I,2.0,999.0,20.0
+1652,2026-10-20,  Rohan Deshmukh,,WEST,Books ,Cash,5.0,999.0,
+2093,2026-10-19,pooja shinde,user1092@mail.com, North ,Electronics,Cash,7.0,999.0,15.0
+1488,01 Sep 2026,ISHA KULKARNI,user487@mail.com, East ,electronics,Cash,2.0,199.0,20.0
+2050,2026-02-16,  Isha Kulkarni,user1049@mail.com,South,Books,U.P.I,1.0,999.0,
+1484,2026-03-14,Pooja Shinde,user483@mail.com,east,Clothing,Card,5.0,499.0,15.0
+1443,21/02/2026,Isha Kulkarni,user442@mail.com,south,Books ,Card,5.0,1499.0,0.0
+1504,2026-10-20,Aarav Patil,user503@mail.com,west,electronics,upi,7.0,199.0,5.0
+1640,2026-03-16,AARAV PATIL,user639@mail.com,South,Sports,Card,3.0,4999.0,5.0
+1583,03/03/2026,AARAV PATIL,user582@mail.com,North,sports,Cash,2.0,2999.0,0.0
+1981,11 Mar 2026,ISHA KULKARNI,user980@mail.com,North,sports,Cash,1.0,499.0,0.0
+1751,07/11/2026,Rohan Deshmukh,user750@mail.com,east,Electronics ,Card,7.0,199.0,5.0
+1954,2026-05-07,Rohan Deshmukh,user953@mail.com,South,Electronics ,NetBanking,1.0,1499.0,0.0
+1577,2026-10-07,,user576@mail.com, East ,Home,NetBanking,6.0,1499.0,15.0
+1674,2026-09-05,  Aarav Patil,user673@mail.com,North,Books,Card,,1499.0,5.0
+1846,2026-02-20,Sneha Joshi,user845@mail.com,West,Home,Cash,7.0,4999.0,0.0
+1874,2026-06-02,  Isha Kulkarni,,south,Books,U.P.I,,1499.0,15.0
+1714,12/08/2026,  Pooja Shinde,user713@mail.com,south,Clothing,Card,2.0,999.0,5.0
+1966,2026-04-18,Isha Kulkarni,user965@mail.com,East,BOOKS,Cash,6.0,499.0,20.0
+1398,2026-02-05,ROHAN DESHMUKH,user397@mail.com,North,Books ,upi,4.0,1499.0,5.0
+1985,08/03/2026,rohan deshmukh,user984@mail.com,North,Electronics,Card,4.0,4999.0,20.0
+2174,2026-03-08,sneha joshi,user1173@mail.com,EAST,Sports ,Card,7.0,4999.0,20.0
+1189,27 Jan 2026,isha kulkarni,user188@mail.com,West,Home,Card,2.0,199.0,0.0
+2103,2026-06-10,rohan deshmukh,user1102@mail.com,NORTH,Books,Card,7.0,,5.0
+1850,2026-07-02,Sneha Joshi,user849@mail.com,South,Books,upi,2.0,199.0,20.0
+1491,2026-10-13,rohan deshmukh,user490@mail.com,East,Home,upi,3.0,199.0,20.0
+2126,2026-11-13,VIKRAM MORE,user1125@mail.com,WEST,sports,upi,4.0,1499.0,10.0
+2087,2026-09-18,  Sneha Joshi,user1086@mail.com,EAST,Home,NetBanking,6.0,199.0,5.0
+2177,25/08/2026,Vikram More,user1176@mail.com,north,Electronics,NetBanking,,199.0,5.0
+1123,2026-01-08,  Vikram More,user122@mail.com,east,Books,NetBanking,4.0,4999.0,15.0
+1010,2026-02-18,Isha Kulkarni,user9@mail.com,South,Books,Card,5.0,1499.0,
+2039,not available,pooja shinde,user1038@mail.com,EAST,CLOTHING,NetBanking,3.0,499.0,
+1165,2026-05-02,  Sneha Joshi,,EAST,clothing,U.P.I,7.0,1499.0,0.0
+1805,2026-01-28,Vikram More,user804@mail.com,south,Electronics,Cash,1.0,2999.0,0.0
+1787,2026-01-13,ROHAN DESHMUKH,user786@mail.com,WEST,Books,Cash,3.0,499.0,20.0
+1623,2026-11-21,Vikram More,user622@mail.com,south,HOME,Card,4.0,199.0,15.0
+1102,2026-06-01,ROHAN DESHMUKH,user101@mail.com,WEST,Clothing,Card,6.0,,0.0
+1232,22/02/2026,  Rohan Deshmukh,user231@mail.com,North,electronics,U.P.I,3.0,199.0,15.0
+1352,2026-07-30,Pooja Shinde,user351@mail.com,South,Books,upi,1.0,499.0,0.0
+1374,2026-09-03,,user373@mail.com,SOUTH,electronics,U.P.I,3.0,,20.0
+1572,2026-07-16,AARAV PATIL,user571@mail.com,East,Home,Card,3.0,199.0,
+1561,2026-03-26,ROHAN DESHMUKH,user560@mail.com,WEST,Clothing,NetBanking,1.0,999.0,
+1727,2026-05-04,pooja shinde,,west,Sports,upi,3.0,999.0,0.0
+1272,2026-10-27,  Sneha Joshi,user271@mail.com,East,Clothing,Cash,6.0,2999.0,20.0
+1622,2026-01-04,Vikram More,user621@mail.com,NORTH,Books,upi,7.0,,
+2029,2026-01-06,Sneha Joshi,user1028@mail.com,East,books,upi,2.0,1499.0,15.0
+1690,2026-11-08,VIKRAM MORE,user689@mail.com,East,Electronics,NetBanking,7.0,499.0,20.0
+1646,2026-05-04,ROHAN DESHMUKH,user645@mail.com,,Electronics,Card,4.0,1499.0,5.0
+1240,18 Mar 2026,sneha joshi,user239@mail.com,South,Books,NetBanking,7.0,4999.0,10.0
+2200,2026-07-20,VIKRAM MORE,user1199@mail.com,,Home,U.P.I,1.0,4999.0,0.0
+1077,not available,Vikram More,user76@mail.com,,sports,U.P.I,3.0,4999.0,5.0
+1224,2026-04-28,  Pooja Shinde,user223@mail.com,North,Clothing,U.P.I,1.0,1499.0,5.0
+1894,2026-11-07,isha kulkarni,user893@mail.com,NORTH,books,Card,,499.0,10.0
+1663,16 Apr 2026,ISHA KULKARNI,user662@mail.com,WEST,Sports ,Card,4.0,4999.0,10.0
+1643,not available,pooja shinde,user642@mail.com,South,Sports ,Cash,6.0,499.0,5.0
+1831,2026-05-25,SNEHA JOSHI,user830@mail.com,EAST,Electronics,U.P.I,4.0,999.0,
+2001,2026-02-23,aarav patil,user1000@mail.com,EAST,Books ,Card,1.0,2999.0,0.0
+2185,2026-06-22,Vikram More,user1184@mail.com,west,Sports,Card,4.0,999.0,0.0
+1519,2026-01-20,  Isha Kulkarni,user518@mail.com,east,Sports,NetBanking,3.0,,10.0
+1970,2026-04-20,AARAV PATIL,user969@mail.com,South,CLOTHING,Cash,1.0,1499.0,10.0
+1461,2026-01-31,  Aarav Patil,user460@mail.com,South,Books,upi,3.0,999.0,5.0
+1312,2026-07-18,  Rohan Deshmukh,user311@mail.com,East,Electronics,upi,3.0,,5.0
+1019,2026-11-20,ROHAN DESHMUKH,user18@mail.com,North,Books,Cash,5.0,999.0,20.0
+1192,2026-08-17,  Isha Kulkarni,user191@mail.com,east,Books,upi,6.0,499.0,0.0
+1414,2026-02-15,Rohan Deshmukh,user413@mail.com,NORTH,Clothing,Cash,2.0,2999.0,
+2180,2026-01-03,  Pooja Shinde,user1179@mail.com,west,books,upi,,4999.0,15.0
+2080,2026-04-13,Vikram More,user1079@mail.com,North,Home ,NetBanking,3.0,4999.0,10.0
+1281,2026-06-11,  Aarav Patil,user280@mail.com,east,Clothing,NetBanking,5.0,999.0,10.0
+1500,2026-10-29,Sneha Joshi,user499@mail.com,NORTH,BOOKS,upi,3.0,499.0,0.0
+1329,2026-06-25,  Sneha Joshi,user328@mail.com,South,Electronics,Card,6.0,999.0,15.0
+1001,2026-02-14,VIKRAM MORE,user0@mail.com,SOUTH,Electronics,Card,1.0,999.0,20.0
+1573,2026-07-04,  Vikram More,user572@mail.com,West,Books ,Cash,6.0,499.0,5.0
+1933,2026-05-04,vikram more,user932@mail.com, West ,Home,Card,6.0,,0.0
+1877,2026-11-17,ISHA KULKARNI,user876@mail.com,,Home,Card,3.0,,0.0
+1756,2026-05-09,sneha joshi,user755@mail.com,East,Home ,upi,1.0,1499.0,10.0
+2107,2026-08-13,Vikram More,user1106@mail.com,south,Electronics,upi,1.0,199.0,5.0
+1610,2026-06-03,ISHA KULKARNI,user609@mail.com,West,Electronics,Cash,1.0,1499.0,0.0
+1742,2026-11-18,VIKRAM MORE,user741@mail.com,East,Electronics,Card,1.0,4999.0,
+1993,2026-03-10,VIKRAM MORE,user992@mail.com,east,Books,NetBanking,2.0,4999.0,0.0
+1907,2026-02-10,Sneha Joshi,,North,Home,NetBanking,1.0,2999.0,20.0
+1340,2026-04-18,Sneha Joshi,user339@mail.com,east,home,NetBanking,1.0,4999.0,15.0
+1183,not available,ISHA KULKARNI,user182@mail.com,West,Home,NetBanking,6.0,999.0,20.0
+1494,2026-01-15,Vikram More,user493@mail.com,south,Electronics,Card,3.0,199.0,20.0
+1663,16 Apr 2026,ISHA KULKARNI,user662@mail.com,WEST,Sports ,Card,4.0,4999.0,10.0
+1782,2026-03-01,vikram more,user781@mail.com,North,BOOKS,Cash,6.0,999.0,15.0
+1097,2026-04-12,ISHA KULKARNI,user96@mail.com,East,Books ,upi,1.0,999.0,0.0
+1667,2026-07-18,,user666@mail.com,North,Books,Cash,3.0,4999.0,0.0
+1928,2026-02-22,Vikram More,user927@mail.com,east,Books,Cash,5.0,499.0,15.0
+1056,2026-09-22,vikram more,user55@mail.com, South ,Home,Card,5.0,499.0,0.0
+1351,08 Apr 2026,AARAV PATIL,,South,clothing,NetBanking,6.0,2999.0,15.0
+1837,2026-07-12,Pooja Shinde,user836@mail.com,North,Sports ,U.P.I,4.0,1499.0,15.0
+1941,2026-04-18,VIKRAM MORE,user940@mail.com, South ,Clothing,Card,5.0,2999.0,15.0
+1772,2026-04-08,  Rohan Deshmukh,user771@mail.com,South,Sports ,NetBanking,5.0,999.0,0.0
+1040,01 Jul 2026,ISHA KULKARNI,invalid-email,South,CLOTHING,Card,3.0,2999.0,
+1523,2026-07-11,sneha joshi,user522@mail.com,North,Sports ,Card,7.0,999.0,10.0
+2170,21/01/2026,SNEHA JOSHI,user1169@mail.com,,Electronics ,U.P.I,4.0,499.0,10.0
+2122,2026-09-02,Pooja Shinde,user1121@mail.com,East,Sports,Cash,7.0,1499.0,15.0
+1305,2026-04-08,isha kulkarni,user304@mail.com,SOUTH,Books,upi,5.0,4999.0,5.0
+1216,2026-02-23,pooja shinde,user215@mail.com,EAST,Books,Cash,-3.0,199.0,20.0
+1826,2026-05-11,  Pooja Shinde,user825@mail.com,South,HOME,U.P.I,3.0,1499.0,5.0
+1299,2026-04-26,ISHA KULKARNI,user298@mail.com,,Electronics ,upi,5.0,999.0,5.0
+1372,2026-08-16,Sneha Joshi,user371@mail.com,North,Sports,Card,5.0,999.0,5.0
+1539,not available,Pooja Shinde,user538@mail.com,East,Home,NetBanking,4.0,,15.0
+2070,2026-01-30,Sneha Joshi,user1069@mail.com,North,Clothing,Cash,3.0,199.0,5.0
+1697,2026-01-04,Rohan Deshmukh,user696@mail.com,east,Home,Cash,4.0,1499.0,10.0
+1238,2026-07-21,  Vikram More,user237@mail.com,south,Electronics,U.P.I,1.0,199.0,5.0
+1377,2026-02-08,VIKRAM MORE,user376@mail.com,West,electronics,upi,5.0,2999.0,10.0
+1089,2026-04-22,ROHAN DESHMUKH,user88@mail.com,West,books,upi,2.0,199.0,20.0
+1524,2026-10-30,ISHA KULKARNI,user523@mail.com,,Electronics,upi,5.0,2999.0,
+1530,2026-10-25,pooja shinde,user529@mail.com,South,electronics,upi,3.0,199.0,
+1344,10/01/2026,  Pooja Shinde,user343@mail.com,West,Books,Cash,3.0,199.0,15.0
+2137,2026-07-26,SNEHA JOSHI,user1136@mail.com,SOUTH,SPORTS,Cash,7.0,4999.0,5.0
+1269,2026-08-13,Sneha Joshi,user268@mail.com,West,Electronics,Card,1.0,1499.0,20.0
+1039,2026-10-04,Aarav Patil,user38@mail.com,West,books,NetBanking,3.0,199.0,15.0
+1153,2026-08-05,VIKRAM MORE,user152@mail.com,SOUTH,Sports ,NetBanking,4.0,499.0,10.0
+1080,2026-03-13,  Vikram More,user79@mail.com,East,Sports ,Cash,2.0,999.0,0.0
+1430,2026-02-26,Isha Kulkarni,user429@mail.com,South,Clothing,U.P.I,3.0,2999.0,15.0
+1242,2026-01-13,isha kulkarni,user241@mail.com,West,Sports,upi,2.0,499.0,10.0
+2079,2026-11-14,  Sneha Joshi,user1078@mail.com, South ,clothing,Cash,,199.0,0.0
+1845,2026-03-14,AARAV PATIL,user844@mail.com,East,Electronics,NetBanking,1.0,499.0,20.0
+1390,2026-08-21,  Aarav Patil,user389@mail.com,South,home,NetBanking,7.0,4999.0,15.0
+1346,2026-02-21,  Isha Kulkarni,user345@mail.com,North,BOOKS,Cash,4.0,4999.0,15.0
+1264,08/02/2026,Sneha Joshi,user263@mail.com,North,Books,NetBanking,2.0,499.0,15.0
+1175,2026-10-17,sneha joshi,user174@mail.com,east,Clothing ,Card,6.0,199.0,0.0
+2152,2026-07-16,Pooja Shinde,user1151@mail.com,SOUTH,Books,Cash,1.0,1499.0,15.0
+1507,2026-04-09,pooja shinde,user506@mail.com,East,Books,upi,3.0,2999.0,20.0
+2059,2026-01-29,isha kulkarni,user1058@mail.com,West,Sports,Cash,2.0,1499.0,15.0
+1025,2026-05-27,isha kulkarni,user24@mail.com,West,Home,NetBanking,4.0,1499.0,0.0
+1162,2026-03-27,ROHAN DESHMUKH,user161@mail.com,North,Sports,upi,3.0,4999.0,10.0
+2053,2026-04-09,AARAV PATIL,user1052@mail.com,NORTH,Books,NetBanking,,499.0,20.0
+1695,2026-08-31,sneha joshi,user694@mail.com,South,Home ,upi,,1499.0,5.0
+1586,2026-10-25,  Isha Kulkarni,user585@mail.com,South,Books,U.P.I,1.0,499.0,5.0
+1120,2026-02-26,  Sneha Joshi,user119@mail.com,,Home,Card,7.0,199.0,
+1059,2026-11-16,Aarav Patil,user58@mail.com,East,SPORTS,upi,5.0,999.0,5.0
+1263,07/07/2026,Sneha Joshi,user262@mail.com,West,Home,Card,1.0,4999.0,
+2137,2026-07-26,SNEHA JOSHI,user1136@mail.com,SOUTH,SPORTS,Cash,7.0,4999.0,5.0
+1571,2026-01-21,AARAV PATIL,user570@mail.com,East,sports,NetBanking,3.0,1499.0,15.0
+2031,2026-05-27,Sneha Joshi,user1030@mail.com,East,Home,Card,1.0,,10.0
+1169,2026-11-05,ROHAN DESHMUKH,user168@mail.com,South,Sports ,Card,5.0,4999.0,0.0
+1082,2026-01-11,Aarav Patil,user81@mail.com,South,Home ,NetBanking,,,5.0
+2025,2026-10-28,sneha joshi,user1024@mail.com,east,Sports,U.P.I,6.0,1499.0,20.0
+1777,2026-05-28,VIKRAM MORE,user776@mail.com,West,Books,U.P.I,4.0,1499.0,10.0
+1739,not available,isha kulkarni,user738@mail.com,NORTH,SPORTS,Cash,3.0,4999.0,15.0
+1911,2026-02-08,POOJA SHINDE,user910@mail.com,EAST,Electronics,Cash,3.0,999.0,10.0
+2050,2026-02-16,  Isha Kulkarni,user1049@mail.com,South,Books,U.P.I,1.0,999.0,
+2098,2026-02-05,  Vikram More,user1097@mail.com, West ,Books,upi,5.0,999.0,
+1222,2026-03-22,ISHA KULKARNI,user221@mail.com,east,Home,Card,1.0,1499.0,10.0
+2054,2026-05-25,  Vikram More,user1053@mail.com,EAST,Home,Card,5.0,999.0,15.0
+2166,2026-07-13,  Aarav Patil,user1165@mail.com,East,clothing,upi,3.0,199.0,20.0
+1411,2026-03-27,Sneha Joshi,user410@mail.com,North,Sports,U.P.I,7.0,499.0,10.0
+1865,2026-10-29,vikram more,user864@mail.com,South,Home ,U.P.I,4.0,1499.0,5.0
+1785,2026-02-02,aarav patil,user784@mail.com,West,clothing,NetBanking,1.0,1499.0,15.0
+1114,2026-04-12,ISHA KULKARNI,user113@mail.com,East,BOOKS,upi,5.0,1499.0,5.0
+2044,2026-11-18,Pooja Shinde,user1043@mail.com,WEST,Home,NetBanking,1.0,1499.0,5.0
+1436,2026-06-01,Rohan Deshmukh,user435@mail.com,East,Electronics,upi,6.0,1499.0,5.0
+1084,2026-03-08,sneha joshi,user83@mail.com,East,Sports,upi,1.0,999.0,20.0
+1093,2026-09-04,  Sneha Joshi,user92@mail.com, East ,Electronics,upi,,2999.0,
+1302,2026-02-15,Aarav Patil,user301@mail.com,South,Electronics,Card,1.0,1499.0,5.0
+1020,2026-07-25,  Rohan Deshmukh,user19@mail.com,South,Clothing,Card,1.0,999999.0,15.0
+1559,2026-03-23,SNEHA JOSHI,user558@mail.com,South,home,upi,1.0,4999.0,15.0
+1186,2026-09-02,  Isha Kulkarni,user185@mail.com,north,Home,Card,6.0,2999.0,0.0
+1228,2026-10-15,Vikram More,user227@mail.com,South,Clothing,upi,7.0,499.0,10.0
+1334,2026-03-27,AARAV PATIL,user333@mail.com,West,Electronics ,Cash,3.0,499.0,15.0
+1509,2026-11-03,Aarav Patil,user508@mail.com,NORTH,Electronics,upi,4.0,1499.0,5.0
+1315,2026-09-20,  Rohan Deshmukh,user314@mail.com,East,Sports,NetBanking,6.0,199.0,20.0
+1791,2026-01-12,Vikram More,user790@mail.com, East ,Electronics ,upi,4.0,199.0,5.0
+2127,2026-08-20,Aarav Patil,user1126@mail.com,west,Books ,Card,4.0,999.0,10.0
+1552,15/06/2026,pooja shinde,user551@mail.com,East,Home,NetBanking,2.0,2999.0,10.0
+1672,25 Jul 2026,Sneha Joshi,user671@mail.com,East,Books,Cash,2.0,999.0,15.0
+2083,2026-04-28,  Pooja Shinde,user1082@mail.com,west,HOME,Cash,5.0,499.0,10.0
+1341,2026-02-01,Aarav Patil,user340@mail.com,South,Home,Cash,2.0,,10.0
+1308,2026-04-05,Aarav Patil,user307@mail.com,,books,upi,5.0,2999.0,
+1923,2026-09-01,  Vikram More,user922@mail.com,WEST,Books,NetBanking,2.0,499.0,5.0
+1018,2026-11-09,isha kulkarni,user17@mail.com, East ,electronics,Cash,7.0,999.0,20.0
+1068,2026-10-23,  Sneha Joshi,user67@mail.com,East,Electronics ,upi,1.0,499.0,20.0
+2075,01/06/2026,  Sneha Joshi,user1074@mail.com,NORTH,Clothing,Card,5.0,4999.0,0.0
+2097,12/08/2026,  Rohan Deshmukh,user1096@mail.com,North,Home ,NetBanking,,999.0,10.0
+1722,2026-08-14,vikram more,user721@mail.com,West,Sports ,Cash,6.0,2999.0,10.0
+1113,2026-01-07,ROHAN DESHMUKH,user112@mail.com,South,Books,NetBanking,3.0,2999.0,5.0
+1726,2026-04-08,  Sneha Joshi,user725@mail.com,,Electronics ,NetBanking,7.0,499.0,15.0
+1517,2026-10-15,Isha Kulkarni,user516@mail.com,South,Books,Card,7.0,1499.0,15.0
+2190,2026-04-12,POOJA SHINDE,user1189@mail.com,,Home,upi,6.0,2999.0,15.0
+1416,2026-07-23,ISHA KULKARNI,user415@mail.com,,home,NetBanking,1.0,999.0,20.0
+1264,08/02/2026,Sneha Joshi,user263@mail.com,North,Books,NetBanking,2.0,499.0,15.0
+2133,23/07/2026,ROHAN DESHMUKH,user1132@mail.com,WEST,Books,Card,7.0,199.0,0.0
+1847,2026-04-19,pooja shinde,user846@mail.com,NORTH,Home ,Card,7.0,999.0,10.0
+1292,2026-09-23,SNEHA JOSHI,user291@mail.com,East,Electronics,NetBanking,3.0,199.0,10.0
+1252,2026-08-01,  Aarav Patil,user251@mail.com, West ,Books,Cash,4.0,1499.0,10.0
+1606,23 Mar 2026,  Vikram More,user605@mail.com,North,Books,U.P.I,4.0,1499.0,5.0
+2026,2026-02-22,Isha Kulkarni,user1025@mail.com,north,home,NetBanking,2.0,1499.0,5.0
+1381,2026-11-11,Isha Kulkarni,user380@mail.com,East,Clothing,upi,2.0,1499.0,20.0
+2073,2026-07-23,  Pooja Shinde,user1072@mail.com,WEST,SPORTS,NetBanking,4.0,4999.0,5.0
+1968,2026-07-09,  Rohan Deshmukh,user967@mail.com,South,Home,upi,7.0,4999.0,20.0
+1368,20/02/2026,SNEHA JOSHI,,North,Books,upi,1.0,499.0,20.0
+1403,2026-10-18,SNEHA JOSHI,user402@mail.com,East,Books,NetBanking,5.0,999.0,5.0
+1679,2026-09-08,rohan deshmukh,user678@mail.com,WEST,Books,upi,4.0,1499.0,5.0
+2109,2026-04-27,SNEHA JOSHI,user1108@mail.com,South,Sports,Card,-3.0,2999.0,15.0
+2027,2026-06-13,  Isha Kulkarni,user1026@mail.com,East,Books,U.P.I,4.0,999.0,0.0
+1900,22 Aug 2026,  Isha Kulkarni,user899@mail.com,West,Home,Card,2.0,4999.0,0.0
+1536,2026-07-16,vikram more,user535@mail.com,North,Home ,Cash,2.0,499.0,0.0
+1952,2026-09-24,  Rohan Deshmukh,user951@mail.com,North,Clothing,Card,2.0,499.0,5.0
+1980,2026-01-19,SNEHA JOSHI,user979@mail.com,South,electronics,Cash,6.0,1499.0,15.0
+1497,2026-11-18,rohan deshmukh,user496@mail.com,North,Electronics,upi,4.0,499.0,15.0
+2123,2026-01-25,SNEHA JOSHI,user1122@mail.com,south,Home,Cash,2.0,999.0,15.0
+1460,2026-10-14,Vikram More,user459@mail.com,South,BOOKS,upi,3.0,4999.0,20.0
+1212,2026-01-12,sneha joshi,user211@mail.com,North,Home,upi,3.0,4999.0,5.0
+1938,2026-02-19,Sneha Joshi,user937@mail.com,east,Clothing,Card,1.0,499.0,5.0
+1174,04 Sep 2026,Aarav Patil,user173@mail.com,East,Electronics,upi,6.0,499.0,5.0
+1193,2026-10-18,aarav patil,user192@mail.com,North,home,upi,6.0,199.0,10.0
+1143,2026-06-24,isha kulkarni,,North,Clothing,Card,6.0,199.0,20.0
+1230,2026-07-29,ISHA KULKARNI,user229@mail.com,West,Books ,U.P.I,2.0,999.0,5.0
+1570,2026-02-25,Aarav Patil,user569@mail.com,North,Electronics ,Cash,5.0,4999.0,15.0
+1759,2026-03-02,Pooja Shinde,user758@mail.com,,electronics,upi,3.0,199.0,150.0
+1598,2026-05-12,sneha joshi,user597@mail.com,West,Home,Card,4.0,499.0,0.0
+1762,2026-10-28,Vikram More,user761@mail.com,West,Sports ,NetBanking,4.0,499.0,20.0
+1155,2026-04-05,POOJA SHINDE,user154@mail.com,East,Home,Cash,4.0,4999.0,
+1885,2026-02-02,  Pooja Shinde,user884@mail.com,South,Home,U.P.I,2.0,999.0,15.0
+2019,04/03/2026,pooja shinde,user1018@mail.com,South,Home,upi,1.0,2999.0,15.0
+1075,2026-01-26,AARAV PATIL,user74@mail.com, North ,home,NetBanking,3.0,2999.0,10.0
+1809,2026-11-24,sneha joshi,user808@mail.com,West,CLOTHING,Cash,4.0,2999.0,20.0
+1415,2026-09-09,ISHA KULKARNI,user414@mail.com,North,Books ,Cash,,4999.0,0.0
+1931,2026-01-15,VIKRAM MORE,user930@mail.com,South,HOME,NetBanking,1.0,1499.0,15.0
+1641,2026-03-02,Isha Kulkarni,user640@mail.com,WEST,home,Cash,4.0,499.0,10.0
+1234,2026-06-14,Pooja Shinde,user233@mail.com,,Books ,Card,5.0,1499.0,0.0
+1021,2026-10-14,sneha joshi,user20@mail.com,South,Sports,Card,5.0,1499.0,10.0
+2141,2026-07-29,isha kulkarni,user1140@mail.com,East,electronics,Card,7.0,4999.0,10.0
+1030,2026-02-15,  Isha Kulkarni,user29@mail.com,East,Clothing,Card,3.0,199.0,15.0
+1804,14 Aug 2026,Aarav Patil,user803@mail.com,East,Home,Cash,4.0,499.0,0.0
+1883,2026-03-26,isha kulkarni,user882@mail.com,East,clothing,upi,7.0,2999.0,10.0
+2055,2026-02-26,  Isha Kulkarni,user1054@mail.com,north,Sports,upi,7.0,1499.0,5.0
+1291,14/07/2026,  Sneha Joshi,user290@mail.com,West,Books,Card,5.0,999.0,5.0
+1915,2026-09-20,Rohan Deshmukh,user914@mail.com,NORTH,Home,Card,2.0,2999.0,
+2094,2026-10-18,  Vikram More,user1093@mail.com,East,Electronics ,NetBanking,5.0,1499.0,20.0
+1115,2026-11-04,rohan deshmukh,user114@mail.com, West ,books,Cash,6.0,2999.0,10.0
+1466,not available,Rohan Deshmukh,user465@mail.com,West,Electronics,NetBanking,5.0,,10.0
+1890,2026-11-20,  Sneha Joshi,user889@mail.com,South,Clothing,U.P.I,7.0,499.0,20.0
+1168,2026-04-23,  Isha Kulkarni,user167@mail.com,North,clothing,Card,6.0,999.0,15.0
+1408,2026-05-31,SNEHA JOSHI,, South ,books,Card,4.0,999.0,0.0
+1321,2026-05-04,Pooja Shinde,user320@mail.com,West,Books,NetBanking,,499.0,20.0
+2188,2026-03-28,ROHAN DESHMUKH,user1187@mail.com,South,Books,U.P.I,2.0,4999.0,10.0
+1898,2026-07-07,SNEHA JOSHI,user897@mail.com,North,Sports,Card,7.0,499.0,15.0
+2102,2026-11-05,aarav patil,user1101@mail.com,South,Electronics,Cash,3.0,499.0,15.0
+1705,2026-01-22,rohan deshmukh,user704@mail.com,East,Sports,Card,7.0,199.0,5.0
+1921,2026-09-16,Sneha Joshi,user920@mail.com, West ,BOOKS,upi,3.0,1499.0,0.0
+1567,2026-07-03,  Vikram More,user566@mail.com,NORTH,Electronics,U.P.I,2.0,4999.0,0.0
+1599,11 Jul 2026,  Pooja Shinde,user598@mail.com, West ,Home ,U.P.I,4.0,499.0,5.0
+1258,2026-04-15,isha kulkarni,user257@mail.com, North ,Clothing,U.P.I,4.0,999.0,20.0
+1256,2026-02-13,VIKRAM MORE,user255@mail.com,SOUTH,Sports,U.P.I,5.0,2999.0,10.0
+1728,2026-10-01,Isha Kulkarni,user727@mail.com,south,Home ,Card,2.0,1499.0,15.0
+1706,2026-05-25,ROHAN DESHMUKH,user705@mail.com,North,Sports,upi,7.0,1499.0,10.0
+1988,2026-11-13,Sneha Joshi,user987@mail.com, South ,Clothing,U.P.I,1.0,499.0,
+1498,2026-10-16,Aarav Patil,user497@mail.com,west,Home,U.P.I,7.0,4999.0,20.0
+1899,2026-09-24,,user898@mail.com,South,books,U.P.I,,2999.0,10.0
+1131,2026-11-22,Isha Kulkarni,user130@mail.com,South,Sports,NetBanking,6.0,1499.0,20.0
+1740,2026-02-10,Vikram More,user739@mail.com, East ,Sports,upi,6.0,999.0,15.0
+1101,2026-01-30,AARAV PATIL,user100@mail.com,EAST,Books,Cash,6.0,,10.0
+1172,2026-04-14,Isha Kulkarni,user171@mail.com,North,Books,upi,2.0,999.0,0.0
+1492,2026-01-10,  Vikram More,user491@mail.com,east,Electronics,NetBanking,1.0,999.0,0.0
+2154,05 Sep 2026,Vikram More,user1153@mail.com,South,Clothing,Cash,2.0,499.0,
+1111,2026-01-25,Isha Kulkarni,user110@mail.com,South,Books,upi,2.0,,0.0
+2021,2026-10-09,POOJA SHINDE,,North,Electronics,NetBanking,,499.0,5.0
+1713,05/03/2026,SNEHA JOSHI,user712@mail.com,north,Sports,upi,6.0,499.0,15.0
+1828,not available,isha kulkarni,user827@mail.com,East,Electronics,Cash,5.0,999.0,0.0
+2020,2026-04-20,Isha Kulkarni,user1019@mail.com,SOUTH,Electronics,NetBanking,4.0,4999.0,5.0
+1961,2026-06-14,  Aarav Patil,user960@mail.com,north,sports,U.P.I,5.0,199.0,0.0
+1660,2026-01-01,VIKRAM MORE,user659@mail.com,South,Clothing,NetBanking,7.0,1499.0,10.0
+1271,2026-05-13,Rohan Deshmukh,user270@mail.com,south,Sports,upi,1.0,1499.0,20.0
+1064,2026-04-02,Aarav Patil,user63@mail.com,West,Clothing ,NetBanking,7.0,199.0,15.0
+1394,2026-06-13,aarav patil,user393@mail.com,East,Home ,Cash,1.0,199.0,10.0
+2095,2026-09-27,,user1094@mail.com,South,Books,upi,2.0,4999.0,10.0
+1893,2026-09-11,Pooja Shinde,user892@mail.com,East,Electronics,NetBanking,5.0,499.0,10.0
+1544,2026-04-07,  Vikram More,user543@mail.com,West,Home,Card,6.0,4999.0,5.0
+1779,2026-07-25,  Isha Kulkarni,user778@mail.com,West,SPORTS,Card,4.0,1499.0,15.0
+1170,2026-05-24,pooja shinde,user169@mail.com,West,Electronics,Card,6.0,999.0,
+1037,2026-11-07,  Rohan Deshmukh,user36@mail.com,South,Electronics,NetBanking,,499.0,10.0
+1244,2026-02-08,  Rohan Deshmukh,user243@mail.com,South,Books,Card,7.0,4999.0,20.0
+1083,2026-02-27,SNEHA JOSHI,user82@mail.com,West,clothing,Card,6.0,,5.0
+1946,2026-07-26,aarav patil,user945@mail.com,North,Sports,NetBanking,5.0,999.0,10.0
+1861,2026-08-03,ROHAN DESHMUKH,user860@mail.com,North,Electronics,NetBanking,2.0,2999.0,10.0
+1373,2026-08-18,Rohan Deshmukh,user372@mail.com,South,Home ,Card,3.0,1499.0,15.0
+2047,10 Oct 2026,  Aarav Patil,user1046@mail.com,East,Sports ,upi,,4999.0,10.0
+1752,2026-05-06,Aarav Patil,user751@mail.com, North ,Sports,NetBanking,4.0,4999.0,0.0
+1508,15 May 2026,  Rohan Deshmukh,user507@mail.com,North,Sports,upi,1.0,999.0,0.0
+2038,2026-07-30,ROHAN DESHMUKH,user1037@mail.com,West,books,Cash,5.0,499.0,10.0
+1585,2026-07-17,ISHA KULKARNI,user584@mail.com,West,Books,NetBanking,,999.0,15.0
+1512,01/05/2026,  Isha Kulkarni,user511@mail.com,South,Electronics,NetBanking,3.0,999.0,10.0
+1178,2026-01-23,  Rohan Deshmukh,user177@mail.com,south,Clothing,Card,4.0,1499.0,0.0
+1277,2026-08-31,  Pooja Shinde,user276@mail.com,West,HOME,U.P.I,5.0,499.0,5.0
+1880,2026-03-25,Pooja Shinde,user879@mail.com,south,Clothing,Cash,4.0,4999.0,5.0
+1548,2026-04-18,POOJA SHINDE,user547@mail.com,West,Electronics,U.P.I,1.0,199.0,10.0
+1720,27 Aug 2026,  Vikram More,user719@mail.com,West,Clothing,Card,3.0,4999.0,
+1477,2026-09-27,Aarav Patil,user476@mail.com,EAST,Clothing,NetBanking,4.0,199.0,10.0
+1226,2026-01-21,vikram more,user225@mail.com,west,CLOTHING,Cash,7.0,1499.0,0.0
+1633,2026-03-24,SNEHA JOSHI,user632@mail.com,east,Sports,NetBanking,5.0,2999.0,0.0
+1217,2026-06-29,  Rohan Deshmukh,user216@mail.com,South,Sports,Cash,2.0,999.0,0.0
+2054,2026-05-25,  Vikram More,user1053@mail.com,EAST,Home,Card,5.0,999.0,15.0
+1838,17 Oct 2026,rohan deshmukh,user837@mail.com,South,Home,NetBanking,,2999.0,20.0
+1181,2026-11-20,POOJA SHINDE,user180@mail.com,WEST,Books,Cash,5.0,1499.0,10.0
+1919,2026-04-16,  Isha Kulkarni,user918@mail.com,South,Clothing,Card,3.0,199.0,20.0
+1746,2026-04-12,VIKRAM MORE,invalid-email,East,Home,NetBanking,3.0,999.0,20.0
+1902,2026-08-27,Isha Kulkarni,user901@mail.com,South,SPORTS,Card,4.0,499.0,5.0
+2176,2026-09-18,  Sneha Joshi,user1175@mail.com,SOUTH,Sports,Cash,7.0,999.0,5.0
+1678,2026-04-28,rohan deshmukh,user677@mail.com,SOUTH,Home,U.P.I,2.0,,20.0
+1639,2026-01-01,  Rohan Deshmukh,user638@mail.com,WEST,Sports,Cash,2.0,499.0,15.0
+1045,2026-04-12,vikram more,user44@mail.com,West,Home,Card,6.0,199.0,0.0
+1265,2026-01-28,ISHA KULKARNI,user264@mail.com,North,clothing,upi,3.0,199.0,15.0
+2089,2026-03-07,VIKRAM MORE,user1088@mail.com,East,books,NetBanking,,1499.0,
+2192,2026-04-25,SNEHA JOSHI,user1191@mail.com,South,SPORTS,Cash,5.0,499.0,0.0
+1069,11 Apr 2026,sneha joshi,user68@mail.com,East,BOOKS,NetBanking,1.0,199.0,20.0
+1897,2026-08-26,aarav patil,user896@mail.com, North ,ELECTRONICS,Card,4.0,199.0,5.0
+1851,2026-03-30,rohan deshmukh,user850@mail.com,South,Home,Cash,2.0,499.0,10.0
+1095,22/10/2026,sneha joshi,user94@mail.com,East,Home ,U.P.I,5.0,499.0,5.0
+1176,2026-01-14,,user175@mail.com,south,ELECTRONICS,Cash,3.0,4999.0,15.0
+1399,2026-06-16,vikram more,user398@mail.com,West,Sports,Cash,4.0,4999.0,5.0
+1333,2026-05-16,rohan deshmukh,user332@mail.com, West ,electronics,NetBanking,3.0,499.0,150.0
+2057,2026-06-06,Sneha Joshi,user1056@mail.com,South,SPORTS,Card,7.0,199.0,15.0
+1032,18/09/2026,  Isha Kulkarni,,North,Home,Cash,1.0,999.0,5.0
+1745,2026-08-05,  Aarav Patil,user744@mail.com, West ,Books,NetBanking,1.0,1499.0,0.0
+1375,2026-08-20,Vikram More,user374@mail.com,west,sports,NetBanking,4.0,199.0,5.0
+1409,2026-05-06,Aarav Patil,user408@mail.com, East ,Electronics,upi,6.0,2999.0,5.0
+1686,2026-10-21,ROHAN DESHMUKH,user685@mail.com,East,Sports,NetBanking,1.0,999.0,20.0
+1419,2026-04-03,AARAV PATIL,user418@mail.com,south,Home ,NetBanking,7.0,999.0,
+1145,2026-08-13,aarav patil,user144@mail.com,West,Home ,Card,6.0,499.0,15.0
+1266,2026-01-29,Aarav Patil,user265@mail.com,west,Clothing,upi,7.0,4999.0,20.0
+1987,2026-02-24,  Aarav Patil,user986@mail.com,West,Electronics,Cash,1.0,1499.0,5.0
+1015,2026-06-29,POOJA SHINDE,user14@mail.com, West ,Home ,U.P.I,6.0,1499.0,20.0
+2119,2026-11-09,POOJA SHINDE,user1118@mail.com,West,HOME,Card,4.0,499.0,20.0
+1529,12/03/2026,vikram more,user528@mail.com,North,Home,Card,3.0,,5.0
+1392,2026-09-23,sneha joshi,user391@mail.com,SOUTH,Electronics,NetBanking,2.0,199.0,5.0
+1854,not available,  Pooja Shinde,user853@mail.com,North,Books,U.P.I,1.0,199.0,0.0
+1730,not available,  Sneha Joshi,user729@mail.com,South,Books,Card,5.0,1499.0,20.0
+1802,2026-07-10,Pooja Shinde,,north,Clothing,Card,3.0,499.0,10.0
+1079,25/11/2026,  Vikram More,user78@mail.com,West,Clothing,Cash,4.0,2999.0,5.0
+1604,21/09/2026,Isha Kulkarni,user603@mail.com, South ,Sports,Card,3.0,1499.0,
+1388,2026-09-26,isha kulkarni,user387@mail.com,East,Clothing,NetBanking,2.0,4999.0,10.0
+1184,2026-10-06,  Pooja Shinde,user183@mail.com,South,Books,upi,3.0,2999.0,20.0
+1836,2026-09-24,ISHA KULKARNI,user835@mail.com,East,Books,NetBanking,7.0,999.0,5.0
+1191,2026-10-30,POOJA SHINDE,user190@mail.com,SOUTH,Sports,Cash,-3.0,,0.0
+1365,2026-03-05,VIKRAM MORE,user364@mail.com,West,sports,Card,1.0,1499.0,20.0
+1869,2026-06-03,VIKRAM MORE,user868@mail.com,west,Home ,upi,5.0,499.0,
+2160,2026-11-07,pooja shinde,user1159@mail.com, West ,ELECTRONICS,Card,1.0,2999.0,5.0
+1246,2026-07-03,Aarav Patil,user245@mail.com,North,Books,U.P.I,4.0,4999.0,15.0
+1882,2026-11-11,Rohan Deshmukh,user881@mail.com,,Sports,NetBanking,5.0,4999.0,10.0
+1275,2026-09-30,  Rohan Deshmukh,user274@mail.com,North,Electronics,NetBanking,7.0,1499.0,10.0
+1148,2026-01-06,pooja shinde,user147@mail.com,West,Home ,NetBanking,6.0,4999.0,5.0
+2130,2026-10-29,AARAV PATIL,user1129@mail.com,NORTH,Electronics,Cash,2.0,1499.0,20.0
+1295,2026-08-07,  Aarav Patil,user294@mail.com,north,Home,Cash,2.0,499.0,0.0
+1325,2026-07-27,Sneha Joshi,user324@mail.com,SOUTH,sports,upi,3.0,499.0,10.0
+1771,2026-09-29,aarav patil,user770@mail.com,,books,upi,3.0,1499.0,10.0
+1800,18 Aug 2026,rohan deshmukh,user799@mail.com,East,home,upi,1.0,999.0,5.0
+1540,2026-05-04,ROHAN DESHMUKH,user539@mail.com,east,BOOKS,NetBanking,6.0,499.0,20.0
+1677,2026-09-09,  Pooja Shinde,user676@mail.com,EAST,Electronics,Cash,7.0,1499.0,0.0
+2135,02 Mar 2026,ISHA KULKARNI,user1134@mail.com,West,Books ,U.P.I,2.0,999.0,15.0
+1901,2026-03-01,AARAV PATIL,user900@mail.com,East,HOME,NetBanking,4.0,999.0,15.0
+1769,2026-06-29,  Sneha Joshi,user768@mail.com,EAST,Electronics,NetBanking,2.0,1499.0,20.0
+1006,2026-07-18,aarav patil,user5@mail.com,South,Home,upi,7.0,1499.0,
+1975,2026-01-08,Vikram More,user974@mail.com,NORTH,home,Cash,3.0,499.0,15.0
+2169,2026-08-01,Sneha Joshi,user1168@mail.com,South,Electronics,upi,2.0,4999.0,0.0
+1104,2026-08-17,ISHA KULKARNI,user103@mail.com,north,Home,NetBanking,4.0,1499.0,
+1211,2026-06-28,  Isha Kulkarni,user210@mail.com,East,SPORTS,Card,2.0,199.0,15.0
+1042,20 Nov 2026,  Aarav Patil,user41@mail.com,east,SPORTS,U.P.I,6.0,,15.0
+1378,2026-09-16,rohan deshmukh,user377@mail.com,West,Home,NetBanking,3.0,999.0,5.0
+1147,19 Aug 2026,  Rohan Deshmukh,user146@mail.com, West ,Clothing ,Card,3.0,1499.0,0.0
+2111,2026-03-02,vikram more,user1110@mail.com,NORTH,Clothing,Cash,1.0,499.0,20.0
+2090,2026-07-24,Rohan Deshmukh,user1089@mail.com,East,clothing,upi,4.0,2999.0,
+1206,17/09/2026,sneha joshi,user205@mail.com,West,Electronics,upi,5.0,199.0,5.0
+2069,2026-04-16,  Isha Kulkarni,user1068@mail.com,NORTH,home,upi,1.0,2999.0,0.0
+1028,2026-04-01,AARAV PATIL,user27@mail.com, East ,Books,upi,1.0,999.0,
+2105,2026-08-11,rohan deshmukh,user1104@mail.com,north,Sports ,Cash,2.0,499.0,20.0
+2138,2026-10-08,ISHA KULKARNI,user1137@mail.com,West,Books,U.P.I,2.0,1499.0,15.0
+1205,2026-06-08,Isha Kulkarni,user204@mail.com,NORTH,clothing,Cash,2.0,2999.0,5.0
+1671,2026-05-03,POOJA SHINDE,user670@mail.com, South ,Books,NetBanking,5.0,4999.0,20.0
+1625,2026-08-24,Sneha Joshi,user624@mail.com, East ,home,Card,4.0,499.0,20.0
+1412,09/10/2026,sneha joshi,user411@mail.com,North,ELECTRONICS,NetBanking,6.0,2999.0,15.0
+1741,2026-10-22,  Sneha Joshi,user740@mail.com,East,Electronics ,Card,6.0,4999.0,15.0
+2033,03 Oct 2026,isha kulkarni,user1032@mail.com,West,Electronics,Cash,2.0,4999.0,0.0
+1074,2026-08-11,pooja shinde,user73@mail.com,South,Books,NetBanking,6.0,1499.0,15.0
+2143,2026-01-09,isha kulkarni,user1142@mail.com,East,Home,Cash,2.0,199.0,15.0
+1999,2026-07-15,pooja shinde,user998@mail.com,South,Clothing ,Card,2.0,1499.0,10.0
+1207,2026-08-15,SNEHA JOSHI,user206@mail.com,east,Home,Card,7.0,999.0,20.0
+1868,2026-06-16,ROHAN DESHMUKH,user867@mail.com,South,electronics,NetBanking,1.0,4999.0,15.0

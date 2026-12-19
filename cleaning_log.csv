@@ -1,0 +1,19 @@
+Step,Issue found,Rows/cells affected,Action taken
+1. Duplicates,Exact duplicate rows,45,Removed
+1. Duplicates,Repeated OrderID,0,Kept first occurrence
+2. Text,Invalid email format,5,Set to missing
+3. Categories,Inconsistent spelling/case in Region,12,Standardised (16 -> 4 unique values)
+3. Categories,Inconsistent spelling/case in Category,15,Standardised (20 -> 5 unique values)
+3. Categories,Inconsistent spelling/case in PaymentMethod,1,Standardised (5 -> 4 unique values)
+4. Dates,Unparseable / non-date values in OrderDate,40,Set to missing; mixed formats unified to YYYY-MM-DD
+5. Validation,Quantity <= 0,12,Set to missing
+5. Validation,Discount outside 0-100%,10,Set to missing
+5. Validation,"Unit price outliers (> 10,499)",8,"Set to missing, then imputed"
+6. Missing values,Missing Quantity,72,Filled with median (4)
+6. Missing values,Missing UnitPrice,53,Filled with median (1499)
+6. Missing values,Missing Discount_%,89,Filled with median (10)
+6. Missing values,Missing Region,50,Filled with 'Unknown'
+6. Missing values,Missing OrderDate,40,Dropped rows (cannot be trended without a date)
+6. Missing values,Missing Email,35,Filled with 'Not provided'
+6. Missing values,Missing CustomerName,25,Filled with 'Not provided'
+7. Derived,Created Revenue and Month columns,1160,Added
